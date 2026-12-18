@@ -14,7 +14,7 @@
 
 ### About
 
-**CAPTAIN Robotics** is the Embodied AI and Robotics research group at the School of Artificial Intelligence, Wuhan University. We focus on generalizable, physically grounded intelligence for real-world robots.
+**CAPTAIN Robotics** is the Embodied AI and Robotics group within [CAPTAIN](http://www.captain-whu.com/en/) at the School of Artificial Intelligence, Wuhan University. We focus on generalizable, physically grounded intelligence for real-world robots.
 
 ### Research
 
