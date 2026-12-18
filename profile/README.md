@@ -2,9 +2,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/logo-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/logo-light.png" />
-    <img alt="CAPTAIN Robotics" src="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/logo-light.png" width="280" />
+    <img alt="CAPTAIN Robotics" src="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/logo-light.png" width="170" />
   </picture>
 </p>
+
+<h2 align="center">CAPTAIN Robotics</h2>
 
 <p align="center">
   <b>Embodied AI &amp; Robotics</b> &nbsp;·&nbsp; School of Artificial Intelligence, Wuhan University
