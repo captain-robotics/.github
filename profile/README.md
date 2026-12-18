@@ -7,9 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Embodied AI &amp; Robotics</b> &nbsp;·&nbsp; School of Artificial Intelligence, Wuhan University<br/>
-  <a href="http://www.captain-whu.com/en/">Website</a> &nbsp;·&nbsp;
-  <a href="mailto:ji.wu@whu.edu.cn">ji.wu@whu.edu.cn</a>
+  <b>Embodied AI &amp; Robotics</b> &nbsp;·&nbsp; School of Artificial Intelligence, Wuhan University
 </p>
 
 ---
@@ -27,7 +25,7 @@
 
 ### Faculty
 
-Xiaoqing Ye &nbsp;·&nbsp; Qingqiu Huang &nbsp;·&nbsp; Gui-Song Xia
+[Xiaoqing Ye](https://shuluoshu.github.io/) &nbsp;·&nbsp; [Qingqiu Huang](https://qqhuang.cn/) &nbsp;·&nbsp; [Gui-Song Xia](http://www.captain-whu.com/en/person/xiaguisong.html)
 
 ### Contact
 
