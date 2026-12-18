@@ -10,7 +10,7 @@
 
 ## About
 
-**CAPTAIN Robotics** is the Embodied AI and Robotics group within [CAPTAIN](http://www.captain-whu.com/en/) at the **School of Artificial Intelligence, Wuhan University**. Working with [Prof. Xiaoqing Ye](https://shuluoshu.github.io/), [Prof. Qingqiu Huang](https://qqhuang.cn/), and [Prof. Gui-Song Xia](http://www.captain-whu.com/en/person/xiaguisong.html), we advance general embodied intelligence that unites perception, reasoning, and real-world physical interaction.
+**CAPTAIN Robotics** is the Embodied AI and Robotics group within [CAPTAIN](http://www.captain-whu.com/en/) at the **School of Artificial Intelligence, Wuhan University**. Advised by [Prof. Xiaoqing Ye](https://shuluoshu.github.io/), [Prof. Qingqiu Huang](https://qqhuang.cn/), and [Prof. Gui-Song Xia](http://www.captain-whu.com/en/person/xiaguisong.html), we advance general embodied intelligence that unites perception, reasoning, and real-world physical interaction.
 
 ## Research
 
