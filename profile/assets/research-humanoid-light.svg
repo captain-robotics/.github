@@ -1,0 +1,624 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 556" width="1200" height="556" role="img" aria-label="CAPTAIN Robotics Four Research Pillars mapped onto a Humanoid Robot: Planning, Manipulation, Locomotion, and Dexterity">
+  <defs>
+    <linearGradient id="rh-bg-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FB"/>
+    </linearGradient>
+    <linearGradient id="rh-card-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="rh-gold-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E1AB2A"/>
+      <stop offset="100%" stop-color="#C99217"/>
+    </linearGradient>
+    <pattern id="rh-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" stroke-width="0.65"/>
+      <circle cx="0" cy="0" r="0.8" fill="#CBD5E1"/>
+    </pattern>
+    <pattern id="rh-sgrid-light" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M 14 0 L 0 0 0 14" fill="none" stroke="#E2E8F0" stroke-width="0.6"/>
+    </pattern>
+    <radialGradient id="rh-mask-g-light" cx="50%" cy="52%" r="46%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="66%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05"/>
+    </radialGradient>
+    <mask id="rh-grid-mask-light">
+      <rect x="0" y="0" width="1200" height="556" fill="url(#rh-mask-g-light)"/>
+    </mask>
+    <clipPath id="rh-clip-light"><rect x="0.5" y="0.5" width="1199" height="555" rx="16"/></clipPath>
+    <clipPath id="rh-c1-light"><rect x="246" y="69" width="138" height="162" rx="10"/></clipPath>
+    <clipPath id="rh-c2-light"><rect x="1028" y="69" width="138" height="162" rx="10"/></clipPath>
+    <clipPath id="rh-c3-light"><rect x="246" y="323" width="138" height="162" rx="10"/></clipPath>
+    <clipPath id="rh-c4-light"><rect x="1028" y="323" width="138" height="162" rx="10"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#rh-clip-light)">
+    <rect x="0" y="0" width="1200" height="556" fill="url(#rh-bg-light)"/>
+    <rect x="0" y="0" width="1200" height="556" fill="url(#rh-grid-light)" mask="url(#rh-grid-mask-light)"/>
+
+    <text x="24" y="33" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="2">SYSTEM ARCHITECTURE<tspan dx="10" fill="#94A3B8">//</tspan><tspan dx="10" fill="#C99217">EMBODIED INTELLIGENCE STACK</tspan></text>
+    <text x="1176" y="33" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#94A3B8" letter-spacing="1.4">HEAD · ARMS · LEGS · 5-FINGER HANDS</text>
+
+    <g>
+      
+      <path d="M 398 132 L 470 132 L 500 102 L 564 102" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.65"/>
+      <path d="M 398 132 L 470 132 L 500 102 L 564 102" fill="none" stroke="url(#rh-gold-light)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="26 260" stroke-dashoffset="286">
+        <animate attributeName="stroke-dashoffset" from="286" to="0" dur="3.8s" begin="0.0s" repeatCount="indefinite"/>
+      </path>
+      <circle r="3" fill="#E1AB2A" opacity="0">
+        <set attributeName="opacity" to="1" begin="0.0s"/>
+        <animateMotion dur="3.8s" begin="0.0s" repeatCount="indefinite" path="M 398 132 L 470 132 L 500 102 L 564 102"/>
+      </circle>
+      
+      <path d="M 802 152 L 750 152 L 687 217" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.65"/>
+      <path d="M 802 152 L 750 152 L 687 217" fill="none" stroke="url(#rh-gold-light)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="26 260" stroke-dashoffset="286">
+        <animate attributeName="stroke-dashoffset" from="286" to="0" dur="4.0s" begin="0.5s" repeatCount="indefinite"/>
+      </path>
+      <circle r="3" fill="#E1AB2A" opacity="0">
+        <set attributeName="opacity" to="1" begin="0.5s"/>
+        <animateMotion dur="4.0s" begin="0.5s" repeatCount="indefinite" path="M 802 152 L 750 152 L 687 217"/>
+      </circle>
+      
+      <path d="M 398 392 L 546 392" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.65"/>
+      <path d="M 398 392 L 546 392" fill="none" stroke="url(#rh-gold-light)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="26 260" stroke-dashoffset="286">
+        <animate attributeName="stroke-dashoffset" from="286" to="0" dur="3.6s" begin="1.0s" repeatCount="indefinite"/>
+      </path>
+      <circle r="3" fill="#E1AB2A" opacity="0">
+        <set attributeName="opacity" to="1" begin="1.0s"/>
+        <animateMotion dur="3.6s" begin="1.0s" repeatCount="indefinite" path="M 398 392 L 546 392"/>
+      </circle>
+      
+      <path d="M 802 384 L 772 384 L 740 316" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.65"/>
+      <path d="M 802 384 L 772 384 L 740 316" fill="none" stroke="url(#rh-gold-light)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="26 260" stroke-dashoffset="286">
+        <animate attributeName="stroke-dashoffset" from="286" to="0" dur="3.8s" begin="1.4s" repeatCount="indefinite"/>
+      </path>
+      <circle r="3" fill="#E1AB2A" opacity="0">
+        <set attributeName="opacity" to="1" begin="1.4s"/>
+        <animateMotion dur="3.8s" begin="1.4s" repeatCount="indefinite" path="M 802 384 L 772 384 L 740 316"/>
+      </circle>
+    </g>
+
+    
+    <g id="humanoid-robot-light" transform="translate(-8, 0)">
+      <line x1="600" y1="54" x2="600" y2="510" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 5"/>
+      <line x1="516" y1="102" x2="684" y2="102" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2 4" opacity="0.6"/>
+      <line x1="516" y1="292" x2="684" y2="292" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2 4" opacity="0.6"/>
+      <line x1="516" y1="392" x2="684" y2="392" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2 4" opacity="0.6"/>
+
+      <!-- Dynamic Ground-Plane Datum & Whole-Body Balance Force Rings -->
+      <ellipse cx="600" cy="488" rx="110" ry="19" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+      <ellipse cx="600" cy="488" rx="78" ry="13" fill="none" stroke="#C99217" stroke-width="1" stroke-dasharray="5 6" opacity="0.5"/>
+      <ellipse cx="600" cy="488" rx="46" ry="8" fill="none" stroke="#C99217" stroke-width="1.3" opacity="0">
+        <animate attributeName="rx" values="46;106;46" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="ry" values="8;18;8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.6;0.04;0.6" dur="4.2s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="556" cy="486" rx="22" ry="5" fill="#C99217" opacity="0.16">
+        <animate attributeName="opacity" values="0.28;0.08;0.28" dur="3.4s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="644" cy="486" rx="22" ry="5" fill="#C99217" opacity="0.16">
+        <animate attributeName="opacity" values="0.08;0.28;0.08" dur="3.4s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <!-- Left Leg -->
+      <g>
+        <path d="M 564 298 L 590 298 L 580 386 L 552 386 Z" fill="#0F172A"/>
+        <line x1="572" y1="308" x2="565" y2="376" stroke="#F3F6FA" stroke-width="1.5" opacity="0.45"/>
+        <path d="M 554 396 L 578 396 L 569 468 L 551 468 Z" fill="#1E293B"/>
+        <line x1="564" y1="406" x2="559" y2="458" stroke="#F3F6FA" stroke-width="1.2" opacity="0.45"/>
+        <path d="M 547 468 L 571 468 L 574 481 C 574 484, 571 486, 566 486 L 537 486 C 534 486, 533 483, 535 480 Z" fill="#0F172A"/>
+        <circle cx="566" cy="392" r="10.5" fill="#F3F6FA" stroke="#C99217" stroke-width="2.4"/>
+        <circle cx="566" cy="392" r="4" fill="#C99217"/>
+        <circle cx="560" cy="468" r="6" fill="#F3F6FA" stroke="#334155" stroke-width="2"/>
+        <circle cx="560" cy="468" r="2.2" fill="#C99217"/>
+      </g>
+
+      <!-- Right Leg -->
+      <g>
+        <path d="M 610 298 L 636 298 L 648 386 L 620 386 Z" fill="#0F172A"/>
+        <line x1="628" y1="308" x2="635" y2="376" stroke="#F3F6FA" stroke-width="1.5" opacity="0.45"/>
+        <path d="M 622 396 L 646 396 L 649 468 L 631 468 Z" fill="#1E293B"/>
+        <line x1="636" y1="406" x2="641" y2="458" stroke="#F3F6FA" stroke-width="1.2" opacity="0.45"/>
+        <path d="M 629 468 L 653 468 L 665 480 C 667 483, 666 486, 663 486 L 634 486 C 629 486, 626 484, 626 481 Z" fill="#0F172A"/>
+        <circle cx="634" cy="392" r="10.5" fill="#F3F6FA" stroke="#C99217" stroke-width="2.4"/>
+        <circle cx="634" cy="392" r="4" fill="#C99217"/>
+        <circle cx="640" cy="468" r="6" fill="#F3F6FA" stroke="#334155" stroke-width="2"/>
+        <circle cx="640" cy="468" r="2.2" fill="#C99217"/>
+      </g>
+
+      <!-- Pelvis -->
+      <path d="M 573 266 L 627 266 L 636 296 L 608 308 L 592 308 L 564 296 Z" fill="#1E293B"/>
+      <circle cx="576" cy="292" r="7.5" fill="#F3F6FA" stroke="#334155" stroke-width="2"/>
+      <circle cx="576" cy="292" r="2.8" fill="#C99217"/>
+      <circle cx="624" cy="292" r="7.5" fill="#F3F6FA" stroke="#334155" stroke-width="2"/>
+      <circle cx="624" cy="292" r="2.8" fill="#C99217"/>
+
+      <!-- Upper Body (calm breathing motion) -->
+      <g>
+        <animateTransform attributeName="transform" type="translate"
+          values="0 0; 0 -2.5; 0 0"
+          keyTimes="0; 0.5; 1"
+          calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1"
+          dur="4.8s" repeatCount="indefinite"/>
+
+        <rect x="582" y="242" width="36" height="26" rx="6" fill="#334155"/>
+        <line x1="586" y1="255" x2="614" y2="255" stroke="#C99217" stroke-width="1.6" stroke-linecap="round"/>
+
+        <path d="M 552 156
+                 C 554 146, 572 142, 600 142
+                 C 628 142, 646 146, 648 156
+                 L 634 238
+                 C 632 246, 622 250, 600 250
+                 C 578 250, 568 246, 566 238 Z"
+              fill="#0F172A"/>
+        <path d="M 564 162 L 600 176 L 636 162" fill="none" stroke="#F3F6FA" stroke-width="1.4" opacity="0.4"/>
+        <line x1="600" y1="176" x2="600" y2="236" stroke="#F3F6FA" stroke-width="1.4" opacity="0.35"/>
+        <polygon points="600,185 612,197 600,209 588,197" fill="#F3F6FA" stroke="#C99217" stroke-width="1.8"/>
+        <circle cx="600" cy="197" r="3.4" fill="#E1AB2A">
+          <animate attributeName="opacity" values="0.65;1;0.65" dur="2.8s" repeatCount="indefinite"/>
+        </circle>
+
+        <rect x="590" y="128" width="20" height="17" rx="4" fill="#334155"/>
+        <line x1="592" y1="136" x2="608" y2="136" stroke="#C99217" stroke-width="1.5"/>
+
+        <!-- Head / Optical Visor -->
+        <g>
+          <path d="M 576 92
+                   C 576 77, 586 70, 600 70
+                   C 614 70, 624 77, 624 92
+                   L 622 115
+                   C 621 125, 612 131, 600 131
+                   C 588 131, 579 125, 578 115 Z"
+                fill="#0F172A"/>
+          <rect x="579" y="92" width="42" height="18" rx="9" fill="#020617" stroke="#C99217" stroke-width="1.2" stroke-opacity="0.7"/>
+          <rect x="586" y="99.5" width="12" height="3" rx="1.5" fill="#E1AB2A">
+            <animate attributeName="x" values="586;602;586" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="3.6s" repeatCount="indefinite"/>
+          </rect>
+          <circle cx="600" cy="100" r="36" fill="none" stroke="#C99217" stroke-width="1" stroke-dasharray="4 6" opacity="0.4">
+            <animateTransform attributeName="transform" type="rotate" from="0 600 100" to="360 600 100" dur="30s" repeatCount="indefinite"/>
+          </circle>
+        </g>
+
+        <!-- Left Arm -->
+        <g transform="translate(546, 162)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="2 0 0; -2 0 0; 2 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" repeatCount="indefinite"/>
+            <path d="M -8 4 L 8 4 L -12 66 L -26 62 Z" fill="#1E293B"/>
+            <path d="M -25 70 L -11 72 L -20 128 L -31 126 Z" fill="#0F172A"/>
+            <g transform="translate(-26, 130)">
+              <rect x="-6" y="0" width="12" height="13" rx="4" fill="#1E293B"/>
+              <line x1="6" y1="6" x2="11" y2="14" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
+              <line x1="3" y1="12" x2="4" y2="23" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="0" y1="12" x2="0" y2="25" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="-3" y1="12" x2="-4" y2="23" stroke="#0F172A" stroke-width="2.1" stroke-linecap="round"/>
+              <line x1="-6" y1="11" x2="-8" y2="19" stroke="#0F172A" stroke-width="1.9" stroke-linecap="round"/>
+            </g>
+            <circle cx="-26" cy="127" r="4.8" fill="#F3F6FA" stroke="#334155" stroke-width="1.8"/>
+            <circle cx="-26" cy="127" r="1.8" fill="#C99217"/>
+            <circle cx="-19" cy="67" r="7.5" fill="#F3F6FA" stroke="#334155" stroke-width="2"/>
+            <circle cx="-19" cy="67" r="2.5" fill="#C99217"/>
+          </g>
+          <circle cx="0" cy="0" r="10" fill="#F3F6FA" stroke="#C99217" stroke-width="2.2"/>
+          <circle cx="0" cy="0" r="3.6" fill="#C99217"/>
+        </g>
+
+        <!-- Right Arm -->
+        <g transform="translate(654, 162)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="-2.5 0 0; 2.5 0 0; -2.5 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" repeatCount="indefinite"/>
+            <path d="M -8 4 L 8 4 L 38 56 L 24 62 Z" fill="#1E293B"/>
+            <path d="M 26 66 L 40 60 L 76 116 L 64 122 Z" fill="#0F172A"/>
+            <g transform="translate(72, 126) rotate(-24)">
+              <rect x="-6" y="0" width="13" height="13" rx="4" fill="#1E293B"/>
+              <line x1="-6" y1="6" x2="-12" y2="14" stroke="#C99217" stroke-width="2.4" stroke-linecap="round"/>
+              <line x1="-3" y1="12" x2="-4" y2="24" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="0" y1="12" x2="0" y2="26" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="3.5" y1="12" x2="4.5" y2="24" stroke="#0F172A" stroke-width="2.1" stroke-linecap="round"/>
+              <line x1="6.5" y1="11" x2="8.5" y2="20" stroke="#0F172A" stroke-width="1.9" stroke-linecap="round"/>
+            </g>
+            <circle cx="32" cy="60" r="8.5" fill="#F3F6FA" stroke="#C99217" stroke-width="2.4"/>
+            <circle cx="32" cy="60" r="3.2" fill="#C99217"/>
+            <circle cx="70" cy="119" r="5" fill="#F3F6FA" stroke="#C99217" stroke-width="1.8"/>
+          </g>
+          <circle cx="0" cy="0" r="10" fill="#F3F6FA" stroke="#C99217" stroke-width="2.2"/>
+          <circle cx="0" cy="0" r="3.6" fill="#C99217"/>
+        </g>
+      </g>
+
+      <!-- Hand Magnification Loupe -->
+      <g>
+        <circle cx="732" cy="298" r="24" fill="#C99217" fill-opacity="0.06" stroke="#C99217" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <circle cx="732" cy="298" r="24" fill="none" stroke="#E1AB2A" stroke-width="1" opacity="0.5">
+          <animate attributeName="r" values="24;31;24" dur="3.6s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.55;0;0.55" dur="3.6s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <!-- Anatomical Target Anchor Reticles -->
+      <circle cx="572" cy="102" r="4" fill="#E1AB2A" stroke="#F3F6FA" stroke-width="1.4"/>
+      <circle cx="695" cy="217" r="4" fill="#E1AB2A" stroke="#F3F6FA" stroke-width="1.4"/>
+      <circle cx="554" cy="392" r="4" fill="#E1AB2A" stroke="#F3F6FA" stroke-width="1.4"/>
+    </g>
+    
+
+    
+    <g>
+      <rect x="20" y="54" width="378" height="192" rx="14" fill="url(#rh-card-light)" stroke="#D8DEE4" stroke-width="1"/>
+
+      <!-- Left clean editorial typography (no cluttered pill badges) -->
+      <text x="42" y="92" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C99217" letter-spacing="1.4">01<tspan dx="6" fill="#94A3B8" font-weight="400">//</tspan><tspan dx="6" fill="#64748B" font-weight="600">COGNITION</tspan></text>
+      <text x="42" y="128" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#0F172A" letter-spacing="-0.2">Planning</text>
+      <line x1="42" y1="142" x2="72" y2="142" stroke="#C99217" stroke-width="2" stroke-linecap="round"/>
+      <text x="42" y="168" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#475569">Task &amp; motion planning,</text><text x="42" y="188" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#475569">embodied reasoning, and</text><text x="42" y="208" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#475569">predictive world models.</text>
+
+      <!-- Right live animated kinematic viewport -->
+      <rect x="246" y="69" width="138" height="162" rx="10" fill="#F3F6FA" stroke="#E2E8F0" stroke-width="1"/>
+      <g clip-path="url(#rh-c1-light)">
+        <rect x="246" y="69" width="138" height="162" fill="url(#rh-sgrid-light)" opacity="0.9"/>
+        <text x="256" y="85" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#94A3B8" letter-spacing="1">PLANNER // RRT*</text>
+        <g transform="translate(248.36, 106.64) scale(0.6800)">
+          
+    <rect x="32" y="30" width="44" height="34" rx="5" fill="#E8EEF5" stroke="#BCC8D8" stroke-width="1.3"/>
+    <line x1="40" y1="38" x2="68" y2="56" stroke="#BCC8D8" stroke-width="0.9" opacity="0.65"/>
+    <line x1="40" y1="56" x2="68" y2="38" stroke="#BCC8D8" stroke-width="0.9" opacity="0.65"/>
+
+    <rect x="118" y="80" width="52" height="42" rx="5" fill="#E8EEF5" stroke="#BCC8D8" stroke-width="1.3"/>
+    <line x1="126" y1="88" x2="162" y2="114" stroke="#BCC8D8" stroke-width="0.9" opacity="0.65"/>
+    <line x1="126" y1="114" x2="162" y2="88" stroke="#BCC8D8" stroke-width="0.9" opacity="0.65"/>
+
+    <g stroke="#94A3B8" stroke-width="1.15" stroke-opacity="0.55" fill="none">
+      <path d="M 26 132 L 48 96 L 32 78"/>
+      <path d="M 48 96 L 84 86 L 96 120 L 112 130"/>
+      <path d="M 84 86 L 94 46 L 124 28"/>
+      <path d="M 94 46 L 90 14 L 130 10"/>
+      <path d="M 96 120 L 72 140"/>
+      <path d="M 124 28 L 150 52 L 176 46"/>
+    </g>
+    <g fill="#94A3B8" opacity="0.72">
+      <circle cx="48" cy="96" r="2.2"/><circle cx="32" cy="78" r="1.8"/>
+      <circle cx="84" cy="86" r="2.5"/><circle cx="96" cy="120" r="2"/>
+      <circle cx="94" cy="46" r="2.2"/><circle cx="124" cy="28" r="2.2"/>
+      <circle cx="90" cy="14" r="1.8"/><circle cx="150" cy="52" r="1.8"/>
+    </g>
+
+    <path d="M 26 132 C 52 130, 62 104, 84 86 C 106 68, 116 34, 170 18" fill="none" stroke="#C99217" stroke-width="2.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <path d="M 26 132 C 52 130, 62 104, 84 86 C 106 68, 116 34, 170 18" fill="none" stroke="#E1AB2A" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="48 180" stroke-dashoffset="228">
+      <animate attributeName="stroke-dashoffset" from="228" to="0" dur="4.2s" repeatCount="indefinite"/>
+    </path>
+
+    <circle cx="26" cy="132" r="5.2" fill="#0F172A"/><circle cx="26" cy="132" r="2.2" fill="#F3F6FA"/>
+    <text x="14" y="148" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748B">q₀</text>
+
+    <circle cx="170" cy="18" r="5.5" fill="none" stroke="#C99217" stroke-width="1.6">
+      <animate attributeName="r" values="6;15;6" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.82;0.05;0.82" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="170" cy="18" r="5" fill="#C99217"/>
+    <text x="172" y="34" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#C99217">q*</text>
+
+    <circle r="4.2" fill="#E1AB2A" stroke="#F3F6FA" stroke-width="1.3" opacity="0">
+      <set attributeName="opacity" to="1" begin="0s"/>
+      <animateMotion dur="4.2s" repeatCount="indefinite" path="M 26 132 C 52 130, 62 104, 84 86 C 106 68, 116 34, 170 18"/>
+    </circle>
+    
+        </g>
+      </g>
+
+      <!-- Leader connector port -->
+      <circle cx="398" cy="132" r="4.2" fill="#FFFFFF" stroke="#C99217" stroke-width="1.8"/>
+    </g>
+    
+    <g>
+      <rect x="802" y="54" width="378" height="192" rx="14" fill="url(#rh-card-light)" stroke="#D8DEE4" stroke-width="1"/>
+
+      <!-- Left clean editorial typography (no cluttered pill badges) -->
+      <text x="824" y="92" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C99217" letter-spacing="1.4">02<tspan dx="6" fill="#94A3B8" font-weight="400">//</tspan><tspan dx="6" fill="#64748B" font-weight="600">GENERALIST</tspan></text>
+      <text x="824" y="128" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#0F172A" letter-spacing="-0.2">Manipulation</text>
+      <line x1="824" y1="142" x2="854" y2="142" stroke="#C99217" stroke-width="2" stroke-linecap="round"/>
+      <text x="824" y="168" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#475569">Generalist, mobile, and</text><text x="824" y="188" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#475569">bimanual manipulation</text><text x="824" y="208" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#475569">in open-world scenes.</text>
+
+      <!-- Right live animated kinematic viewport -->
+      <rect x="1028" y="69" width="138" height="162" rx="10" fill="#F3F6FA" stroke="#E2E8F0" stroke-width="1"/>
+      <g clip-path="url(#rh-c2-light)">
+        <rect x="1028" y="69" width="138" height="162" fill="url(#rh-sgrid-light)" opacity="0.9"/>
+        <text x="1038" y="85" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#94A3B8" letter-spacing="1">ARM // 3-DOF FK</text>
+        <g transform="translate(1030.36, 106.64) scale(0.6800)">
+          
+    <line x1="12" y1="132" x2="184" y2="132" stroke="#94A3B8" stroke-width="1.4"/>
+    <line x1="115" y1="132" x2="115" y2="138" stroke="#C99217" stroke-width="1.4"/>
+    <line x1="155" y1="132" x2="155" y2="138" stroke="#C99217" stroke-width="1.4"/>
+
+    <path d="M 46 38 A 92 92 0 0 1 164 98" fill="none" stroke="#C99217" stroke-width="1.1" stroke-dasharray="3 5" opacity="0.48"/>
+
+    <g>
+      <rect x="125" y="112" width="20" height="20" rx="3" fill="#FEF6E2" stroke="#C99217" stroke-width="2"/>
+      <circle cx="135" cy="122" r="2.4" fill="#C99217"/>
+      <rect x="121" y="108" width="28" height="28" rx="5" fill="none" stroke="#C99217" stroke-width="1.1" opacity="0">
+        <animate attributeName="opacity" values="0;0.65;0" keyTimes="0;0.5;1" dur="5.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <path d="M 26 132 L 32 116 L 60 116 L 66 132 Z" fill="#0F172A"/>
+
+    <g transform="translate(46, 116)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate"
+          values="-6 0 0; 10 0 0; -6 0 0"
+          keyTimes="0; 0.5; 1"
+          calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1"
+          dur="5.2s" repeatCount="indefinite"/>
+        <line x1="0" y1="0" x2="34" y2="-56" stroke="#0F172A" stroke-width="10.5" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="34" y2="-56" stroke="#F3F6FA" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>
+        <g transform="translate(34, -56)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="4 0 0; 8 0 0; 4 0 0"
+              keyTimes="0; 0.5; 1"
+              calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1"
+              dur="5.2s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="54" y2="18" stroke="#0F172A" stroke-width="8.5" stroke-linecap="round"/>
+            <line x1="0" y1="0" x2="54" y2="18" stroke="#F3F6FA" stroke-width="1.6" stroke-linecap="round" opacity="0.65"/>
+            <g transform="translate(54, 18)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate"
+                  values="2 0 0; -18 0 0; 2 0 0"
+                  keyTimes="0; 0.5; 1"
+                  calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1"
+                  dur="5.2s" repeatCount="indefinite"/>
+                <rect x="-12" y="4" width="24" height="5" rx="2" fill="#0F172A"/>
+                <g>
+                  <path d="M -11 9 L -11 22 L -8 24" fill="none" stroke="#C99217" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  <animateTransform attributeName="transform" type="translate" values="-2.5 0; 1.2 0; -2.5 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="5.2s" repeatCount="indefinite"/>
+                </g>
+                <g>
+                  <path d="M 11 9 L 11 22 L 8 24" fill="none" stroke="#C99217" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  <animateTransform attributeName="transform" type="translate" values="2.5 0; -1.2 0; 2.5 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="5.2s" repeatCount="indefinite"/>
+                </g>
+              </g>
+              <circle cx="0" cy="0" r="5.2" fill="#F3F6FA" stroke="#C99217" stroke-width="2.3"/>
+            </g>
+          </g>
+          <circle cx="0" cy="0" r="6.8" fill="#F3F6FA" stroke="#C99217" stroke-width="2.5"/>
+          <circle cx="0" cy="0" r="2.3" fill="#C99217"/>
+        </g>
+      </g>
+      <circle cx="0" cy="0" r="7.2" fill="#F3F6FA" stroke="#0F172A" stroke-width="2.6"/>
+      <circle cx="0" cy="0" r="2.6" fill="#C99217"/>
+    </g>
+    
+        </g>
+      </g>
+
+      <!-- Leader connector port -->
+      <circle cx="802" cy="152" r="4.2" fill="#FFFFFF" stroke="#C99217" stroke-width="1.8"/>
+    </g>
+    
+    <g>
+      <rect x="20" y="308" width="378" height="192" rx="14" fill="url(#rh-card-light)" stroke="#D8DEE4" stroke-width="1"/>
+
+      <!-- Left clean editorial typography (no cluttered pill badges) -->
+      <text x="42" y="346" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C99217" letter-spacing="1.4">03<tspan dx="6" fill="#94A3B8" font-weight="400">//</tspan><tspan dx="6" fill="#64748B" font-weight="600">WHOLE-BODY</tspan></text>
+      <text x="42" y="382" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#0F172A" letter-spacing="-0.2">Locomotion</text>
+      <line x1="42" y1="396" x2="72" y2="396" stroke="#C99217" stroke-width="2" stroke-linecap="round"/>
+      <text x="42" y="422" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#475569">Whole-body control,</text><text x="42" y="442" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#475569">agile bipedal gait, and</text><text x="42" y="462" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#475569">sim-to-real transfer.</text>
+
+      <!-- Right live animated kinematic viewport -->
+      <rect x="246" y="323" width="138" height="162" rx="10" fill="#F3F6FA" stroke="#E2E8F0" stroke-width="1"/>
+      <g clip-path="url(#rh-c3-light)">
+        <rect x="246" y="323" width="138" height="162" fill="url(#rh-sgrid-light)" opacity="0.9"/>
+        <text x="256" y="339" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#94A3B8" letter-spacing="1">GAIT // Φ(t)</text>
+        <g transform="translate(248.36, 360.64) scale(0.6800)">
+          
+    <defs><clipPath id="wclip-rh-loco-light"><rect x="12" y="10" width="172" height="114"/></clipPath></defs>
+    <line x1="12" y1="68" x2="184" y2="68" stroke="#CBD5E1" stroke-width="1.1" stroke-dasharray="3 4"/>
+    <line x1="98" y1="12" x2="98" y2="122" stroke="#C99217" stroke-width="1.1" stroke-opacity="0.4" stroke-dasharray="2 3"/>
+
+    <g clip-path="url(#wclip-rh-loco-light)">
+      <g>
+        <path d="M 12.0 68.0 L 13.8 69.9 L 15.5 71.8 L 17.2 73.7 L 19.0 75.7 L 20.8 77.7 L 22.5 79.7 L 24.2 81.8 L 26.0 83.8 L 27.8 85.7 L 29.5 87.4 L 31.2 88.9 L 33.0 90.1 L 34.8 90.9 L 36.5 91.3 L 38.2 91.2 L 40.0 90.5 L 41.8 89.3 L 43.5 87.5 L 45.2 85.2 L 47.0 82.4 L 48.8 79.2 L 50.5 75.7 L 52.2 71.9 L 54.0 68.0 L 55.8 64.1 L 57.5 60.3 L 59.2 56.8 L 61.0 53.6 L 62.8 50.8 L 64.5 48.5 L 66.2 46.7 L 68.0 45.5 L 69.8 44.8 L 71.5 44.7 L 73.2 45.1 L 75.0 45.9 L 76.8 47.1 L 78.5 48.6 L 80.2 50.3 L 82.0 52.2 L 83.8 54.2 L 85.5 56.3 L 87.2 58.3 L 89.0 60.3 L 90.8 62.3 L 92.5 64.2 L 94.2 66.1 L 96.0 68.0 L 97.8 69.9 L 99.5 71.8 L 101.2 73.7 L 103.0 75.7 L 104.8 77.7 L 106.5 79.7 L 108.2 81.8 L 110.0 83.8 L 111.8 85.7 L 113.5 87.4 L 115.2 88.9 L 117.0 90.1 L 118.8 90.9 L 120.5 91.3 L 122.2 91.2 L 124.0 90.5 L 125.8 89.3 L 127.5 87.5 L 129.2 85.2 L 131.0 82.4 L 132.8 79.2 L 134.5 75.7 L 136.2 71.9 L 138.0 68.0 L 139.8 64.1 L 141.5 60.3 L 143.2 56.8 L 145.0 53.6 L 146.8 50.8 L 148.5 48.5 L 150.2 46.7 L 152.0 45.5 L 153.8 44.8 L 155.5 44.7 L 157.2 45.1 L 159.0 45.9 L 160.8 47.1 L 162.5 48.6 L 164.2 50.3 L 166.0 52.2 L 167.8 54.2 L 169.5 56.3 L 171.2 58.3 L 173.0 60.3 L 174.8 62.3 L 176.5 64.2 L 178.2 66.1 L 180.0 68.0 L 181.8 69.9 L 183.5 71.8 L 185.2 73.7 L 187.0 75.7 L 188.8 77.7 L 190.5 79.7 L 192.2 81.8 L 194.0 83.8 L 195.8 85.7 L 197.5 87.4 L 199.2 88.9 L 201.0 90.1 L 202.8 90.9 L 204.5 91.3 L 206.2 91.2 L 208.0 90.5 L 209.8 89.3 L 211.5 87.5 L 213.2 85.2 L 215.0 82.4 L 216.8 79.2 L 218.5 75.7 L 220.2 71.9 L 222.0 68.0 L 223.8 64.1 L 225.5 60.3 L 227.2 56.8 L 229.0 53.6 L 230.8 50.8 L 232.5 48.5 L 234.2 46.7 L 236.0 45.5 L 237.8 44.8 L 239.5 44.7 L 241.2 45.1 L 243.0 45.9 L 244.8 47.1 L 246.5 48.6 L 248.2 50.3 L 250.0 52.2 L 251.8 54.2 L 253.5 56.3 L 255.2 58.3 L 257.0 60.3 L 258.8 62.3 L 260.5 64.2 L 262.2 66.1 L 264.0 68.0 L 264.0 68.0 L 12.0 68.0 Z" fill="#C99217" opacity="0.09"/>
+        <path d="M 12.0 68.0 L 13.8 63.2 L 15.5 58.6 L 17.2 54.2 L 19.0 50.2 L 20.8 46.8 L 22.5 44.0 L 24.2 41.8 L 26.0 40.3 L 27.8 39.5 L 29.5 39.3 L 31.2 39.8 L 33.0 40.8 L 34.8 42.3 L 36.5 44.1 L 38.2 46.3 L 40.0 48.6 L 41.8 51.1 L 43.5 53.6 L 45.2 56.1 L 47.0 58.6 L 48.8 61.0 L 50.5 63.4 L 52.2 65.7 L 54.0 68.0 L 55.8 70.3 L 57.5 72.6 L 59.2 75.0 L 61.0 77.4 L 62.8 79.9 L 64.5 82.4 L 66.2 84.9 L 68.0 87.4 L 69.8 89.7 L 71.5 91.9 L 73.2 93.7 L 75.0 95.2 L 76.8 96.2 L 78.5 96.7 L 80.2 96.5 L 82.0 95.7 L 83.8 94.2 L 85.5 92.0 L 87.2 89.2 L 89.0 85.8 L 90.8 81.8 L 92.5 77.4 L 94.2 72.8 L 96.0 68.0 L 97.8 63.2 L 99.5 58.6 L 101.2 54.2 L 103.0 50.2 L 104.8 46.8 L 106.5 44.0 L 108.2 41.8 L 110.0 40.3 L 111.8 39.5 L 113.5 39.3 L 115.2 39.8 L 117.0 40.8 L 118.8 42.3 L 120.5 44.1 L 122.2 46.3 L 124.0 48.6 L 125.8 51.1 L 127.5 53.6 L 129.2 56.1 L 131.0 58.6 L 132.8 61.0 L 134.5 63.4 L 136.2 65.7 L 138.0 68.0 L 139.8 70.3 L 141.5 72.6 L 143.2 75.0 L 145.0 77.4 L 146.8 79.9 L 148.5 82.4 L 150.2 84.9 L 152.0 87.4 L 153.8 89.7 L 155.5 91.9 L 157.2 93.7 L 159.0 95.2 L 160.8 96.2 L 162.5 96.7 L 164.2 96.5 L 166.0 95.7 L 167.8 94.2 L 169.5 92.0 L 171.2 89.2 L 173.0 85.8 L 174.8 81.8 L 176.5 77.4 L 178.2 72.8 L 180.0 68.0 L 181.8 63.2 L 183.5 58.6 L 185.2 54.2 L 187.0 50.2 L 188.8 46.8 L 190.5 44.0 L 192.2 41.8 L 194.0 40.3 L 195.8 39.5 L 197.5 39.3 L 199.2 39.8 L 201.0 40.8 L 202.8 42.3 L 204.5 44.1 L 206.2 46.3 L 208.0 48.6 L 209.8 51.1 L 211.5 53.6 L 213.2 56.1 L 215.0 58.6 L 216.8 61.0 L 218.5 63.4 L 220.2 65.7 L 222.0 68.0 L 223.8 70.3 L 225.5 72.6 L 227.2 75.0 L 229.0 77.4 L 230.8 79.9 L 232.5 82.4 L 234.2 84.9 L 236.0 87.4 L 237.8 89.7 L 239.5 91.9 L 241.2 93.7 L 243.0 95.2 L 244.8 96.2 L 246.5 96.7 L 248.2 96.5 L 250.0 95.7 L 251.8 94.2 L 253.5 92.0 L 255.2 89.2 L 257.0 85.8 L 258.8 81.8 L 260.5 77.4 L 262.2 72.8 L 264.0 68.0" fill="none" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M 12.0 68.0 L 13.8 69.9 L 15.5 71.8 L 17.2 73.7 L 19.0 75.7 L 20.8 77.7 L 22.5 79.7 L 24.2 81.8 L 26.0 83.8 L 27.8 85.7 L 29.5 87.4 L 31.2 88.9 L 33.0 90.1 L 34.8 90.9 L 36.5 91.3 L 38.2 91.2 L 40.0 90.5 L 41.8 89.3 L 43.5 87.5 L 45.2 85.2 L 47.0 82.4 L 48.8 79.2 L 50.5 75.7 L 52.2 71.9 L 54.0 68.0 L 55.8 64.1 L 57.5 60.3 L 59.2 56.8 L 61.0 53.6 L 62.8 50.8 L 64.5 48.5 L 66.2 46.7 L 68.0 45.5 L 69.8 44.8 L 71.5 44.7 L 73.2 45.1 L 75.0 45.9 L 76.8 47.1 L 78.5 48.6 L 80.2 50.3 L 82.0 52.2 L 83.8 54.2 L 85.5 56.3 L 87.2 58.3 L 89.0 60.3 L 90.8 62.3 L 92.5 64.2 L 94.2 66.1 L 96.0 68.0 L 97.8 69.9 L 99.5 71.8 L 101.2 73.7 L 103.0 75.7 L 104.8 77.7 L 106.5 79.7 L 108.2 81.8 L 110.0 83.8 L 111.8 85.7 L 113.5 87.4 L 115.2 88.9 L 117.0 90.1 L 118.8 90.9 L 120.5 91.3 L 122.2 91.2 L 124.0 90.5 L 125.8 89.3 L 127.5 87.5 L 129.2 85.2 L 131.0 82.4 L 132.8 79.2 L 134.5 75.7 L 136.2 71.9 L 138.0 68.0 L 139.8 64.1 L 141.5 60.3 L 143.2 56.8 L 145.0 53.6 L 146.8 50.8 L 148.5 48.5 L 150.2 46.7 L 152.0 45.5 L 153.8 44.8 L 155.5 44.7 L 157.2 45.1 L 159.0 45.9 L 160.8 47.1 L 162.5 48.6 L 164.2 50.3 L 166.0 52.2 L 167.8 54.2 L 169.5 56.3 L 171.2 58.3 L 173.0 60.3 L 174.8 62.3 L 176.5 64.2 L 178.2 66.1 L 180.0 68.0 L 181.8 69.9 L 183.5 71.8 L 185.2 73.7 L 187.0 75.7 L 188.8 77.7 L 190.5 79.7 L 192.2 81.8 L 194.0 83.8 L 195.8 85.7 L 197.5 87.4 L 199.2 88.9 L 201.0 90.1 L 202.8 90.9 L 204.5 91.3 L 206.2 91.2 L 208.0 90.5 L 209.8 89.3 L 211.5 87.5 L 213.2 85.2 L 215.0 82.4 L 216.8 79.2 L 218.5 75.7 L 220.2 71.9 L 222.0 68.0 L 223.8 64.1 L 225.5 60.3 L 227.2 56.8 L 229.0 53.6 L 230.8 50.8 L 232.5 48.5 L 234.2 46.7 L 236.0 45.5 L 237.8 44.8 L 239.5 44.7 L 241.2 45.1 L 243.0 45.9 L 244.8 47.1 L 246.5 48.6 L 248.2 50.3 L 250.0 52.2 L 251.8 54.2 L 253.5 56.3 L 255.2 58.3 L 257.0 60.3 L 258.8 62.3 L 260.5 64.2 L 262.2 66.1 L 264.0 68.0" fill="none" stroke="#E1AB2A" stroke-width="2.5" stroke-linecap="round"/>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-84.0 0" dur="3.4s" repeatCount="indefinite"/>
+      </g>
+    </g>
+
+    <circle cx="98" cy="62.5" r="4.6" fill="#0F172A" stroke="#F3F6FA" stroke-width="1.6">
+      <animate attributeName="cy" values="62.5;53.6;46.4;41.5;39.4;39.9;42.5;46.6;51.4;56.4;61.3;66.0;70.6;75.4;80.3;85.3;90.1;94.0;96.3;96.4;93.9;88.7;81.2;72.1;62.5" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="98" cy="70.1" r="4.6" fill="#E1AB2A" stroke="#F3F6FA" stroke-width="1.6">
+      <animate attributeName="cy" values="70.1;74.0;78.0;82.1;85.9;89.1;91.0;91.1;89.1;84.9;78.7;71.3;63.6;56.3;50.4;46.5;44.8;45.2;47.3;50.6;54.5;58.6;62.6;66.4;70.1" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <g transform="translate(16, 134)">
+      <text x="0" y="9" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#64748B">L</text>
+      <rect x="14" y="2" width="60" height="6.5" rx="3.2" fill="#F1F5F9" stroke="#DCE4EE" stroke-width="0.9"/>
+      <rect x="14" y="2" width="60" height="6.5" rx="3.2" fill="#0F172A">
+        <animate attributeName="opacity" values="0.9;0.15;0.9" dur="3.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="90" y="9" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#C99217">R</text>
+      <rect x="104" y="2" width="60" height="6.5" rx="3.2" fill="#F1F5F9" stroke="#DCE4EE" stroke-width="0.9"/>
+      <rect x="104" y="2" width="60" height="6.5" rx="3.2" fill="#C99217">
+        <animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    
+        </g>
+      </g>
+
+      <!-- Leader connector port -->
+      <circle cx="398" cy="392" r="4.2" fill="#FFFFFF" stroke="#C99217" stroke-width="1.8"/>
+    </g>
+    
+    <g>
+      <rect x="802" y="308" width="378" height="192" rx="14" fill="url(#rh-card-light)" stroke="#D8DEE4" stroke-width="1"/>
+
+      <!-- Left clean editorial typography (no cluttered pill badges) -->
+      <text x="824" y="346" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C99217" letter-spacing="1.4">04<tspan dx="6" fill="#94A3B8" font-weight="400">//</tspan><tspan dx="6" fill="#64748B" font-weight="600">DEXTEROUS HANDS</tspan></text>
+      <text x="824" y="382" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#0F172A" letter-spacing="-0.2">Dexterity</text>
+      <line x1="824" y1="396" x2="854" y2="396" stroke="#C99217" stroke-width="2" stroke-linecap="round"/>
+      <text x="824" y="422" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#475569">Multi-finger grasping,</text><text x="824" y="442" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#475569">in-hand manipulation,</text><text x="824" y="462" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#475569">and tactile force control.</text>
+
+      <!-- Right live animated kinematic viewport -->
+      <rect x="1028" y="323" width="138" height="162" rx="10" fill="#F3F6FA" stroke="#E2E8F0" stroke-width="1"/>
+      <g clip-path="url(#rh-c4-light)">
+        <rect x="1028" y="323" width="138" height="162" fill="url(#rh-sgrid-light)" opacity="0.9"/>
+        <text x="1038" y="339" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#94A3B8" letter-spacing="1">HAND // 5-FINGER</text>
+        <g transform="translate(1030.36, 360.64) scale(0.6800)">
+          
+    <g transform="translate(104.0, 90.0) scale(1.080)">
+      
+      <circle cx="-4" cy="-64" r="14" fill="none" stroke="#C99217" stroke-width="1" opacity="0">
+        <animate attributeName="r" values="8;26;8" dur="4.8s" begin="0.3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.5;0;0.5" dur="4.8s" begin="0.3s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M -25 18
+               C -29 6, -27 -6, -21 -12
+               C -12 -16, 12 -16, 23 -6
+               C 28 0, 29 14, 24 27
+               C 21 35, 16 40, 12 42
+               L -16 42
+               C -21 39, -24 30, -25 18 Z"
+            fill="#0F172A"/>
+      <g stroke="#F3F6FA" stroke-width="1.3" stroke-linecap="round" opacity="0.45" fill="none">
+        <line x1="-15" y1="-2" x2="-9" y2="31"/>
+        <line x1="-3" y1="-4" x2="-3" y2="32"/>
+        <line x1="9" y1="-2" x2="4" y2="31"/>
+        <line x1="19" y1="5" x2="11" y2="30"/>
+      </g>
+      <circle cx="-1" cy="17" r="7.2" fill="#F3F6FA" stroke="#C99217" stroke-width="1.8"/>
+      <circle cx="-1" cy="17" r="2.8" fill="#C99217"/>
+      <rect x="-15" y="44" width="27" height="10" rx="3.5" fill="#334155"/>
+      <line x1="-10" y1="49" x2="7" y2="49" stroke="#C99217" stroke-width="1.6" stroke-linecap="round"/>
+      
+        <g transform="translate(-25.5, 18.0)">
+          <g transform="rotate(-48.0)">
+            <animateTransform attributeName="transform" type="rotate" values="-48.0 0 0; -36.0 0 0; -48.0 0 0" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="0.00s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="-22.0" stroke="#0F172A" stroke-width="9.2" stroke-linecap="round"/>
+            <line x1="0" y1="-3" x2="0" y2="-19.0" stroke="#F3F6FA" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+            <g transform="translate(0, -22.0)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="0 0 0; 10.0 0 0; 0 0 0" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="0.00s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="-17.5" stroke="#0F172A" stroke-width="7.7" stroke-linecap="round"/>
+                <circle cx="0" cy="-17.5" r="2.8" fill="#E1AB2A"/>
+              </g>
+              <circle cx="0" cy="0" r="2.8" fill="#F3F6FA" stroke="#C99217" stroke-width="1.25"/>
+            </g>
+          </g>
+          <circle cx="0" cy="0" r="3.2" fill="#F3F6FA" stroke="#C99217" stroke-width="1.35"/>
+        </g>
+      
+        <g transform="translate(-18.5, -10.0)">
+          <g transform="rotate(-7.5)">
+            <animateTransform attributeName="transform" type="rotate" values="-7.5 0 0; -1.5 0 0; -7.5 0 0" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="0.18s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="-24.0" stroke="#0F172A" stroke-width="8.2" stroke-linecap="round"/>
+            <line x1="0" y1="-3" x2="0" y2="-21.0" stroke="#F3F6FA" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+            <g transform="translate(0, -24.0)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="0 0 0; 5.5 0 0; 0 0 0" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="0.18s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="-16.5" stroke="#0F172A" stroke-width="6.9" stroke-linecap="round"/>
+                
+              <g transform="translate(0, -16.5)">
+                <g>
+                  <animateTransform attributeName="transform" type="rotate" values="0 0 0; 5.5 0 0; 0 0 0" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="0.18s" repeatCount="indefinite"/>
+                  <line x1="0" y1="0" x2="0" y2="-12.0" stroke="#0F172A" stroke-width="5.9" stroke-linecap="round"/>
+                  <circle cx="0" cy="-12.0" r="2.1" fill="#E1AB2A"/>
+                </g>
+                <circle cx="0" cy="0" r="1.9" fill="#F3F6FA" stroke="#C99217" stroke-width="1.15"/>
+              </g>
+              </g>
+              <circle cx="0" cy="0" r="2.5" fill="#F3F6FA" stroke="#C99217" stroke-width="1.25"/>
+            </g>
+          </g>
+          <circle cx="0" cy="0" r="2.9" fill="#F3F6FA" stroke="#C99217" stroke-width="1.35"/>
+        </g>
+      
+        <g transform="translate(-4.0, -13.5)">
+          <g transform="rotate(-0.5)">
+            <animateTransform attributeName="transform" type="rotate" values="-0.5 0 0; 5.0 0 0; -0.5 0 0" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="0.34s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="-27.0" stroke="#0F172A" stroke-width="8.5" stroke-linecap="round"/>
+            <line x1="0" y1="-3" x2="0" y2="-24.0" stroke="#F3F6FA" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+            <g transform="translate(0, -27.0)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="0 0 0; 5.0 0 0; 0 0 0" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="0.34s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="-18.0" stroke="#0F172A" stroke-width="7.1" stroke-linecap="round"/>
+                
+              <g transform="translate(0, -18.0)">
+                <g>
+                  <animateTransform attributeName="transform" type="rotate" values="0 0 0; 5.0 0 0; 0 0 0" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="0.34s" repeatCount="indefinite"/>
+                  <line x1="0" y1="0" x2="0" y2="-13.0" stroke="#0F172A" stroke-width="6.1" stroke-linecap="round"/>
+                  <circle cx="0" cy="-13.0" r="2.2" fill="#E1AB2A"/>
+                </g>
+                <circle cx="0" cy="0" r="2.0" fill="#F3F6FA" stroke="#C99217" stroke-width="1.15"/>
+              </g>
+              </g>
+              <circle cx="0" cy="0" r="2.5" fill="#F3F6FA" stroke="#C99217" stroke-width="1.25"/>
+            </g>
+          </g>
+          <circle cx="0" cy="0" r="3.0" fill="#F3F6FA" stroke="#C99217" stroke-width="1.35"/>
+        </g>
+      
+        <g transform="translate(10.5, -10.5)">
+          <g transform="rotate(6.0)">
+            <animateTransform attributeName="transform" type="rotate" values="6.0 0 0; 12.5 0 0; 6.0 0 0" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="0.50s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="-24.0" stroke="#0F172A" stroke-width="8.0" stroke-linecap="round"/>
+            <line x1="0" y1="-3" x2="0" y2="-21.0" stroke="#F3F6FA" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+            <g transform="translate(0, -24.0)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="0 0 0; 6.0 0 0; 0 0 0" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="0.50s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="-16.5" stroke="#0F172A" stroke-width="6.7" stroke-linecap="round"/>
+                
+              <g transform="translate(0, -16.5)">
+                <g>
+                  <animateTransform attributeName="transform" type="rotate" values="0 0 0; 6.0 0 0; 0 0 0" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="0.50s" repeatCount="indefinite"/>
+                  <line x1="0" y1="0" x2="0" y2="-11.5" stroke="#0F172A" stroke-width="5.8" stroke-linecap="round"/>
+                  <circle cx="0" cy="-11.5" r="2.1" fill="#E1AB2A"/>
+                </g>
+                <circle cx="0" cy="0" r="1.9" fill="#F3F6FA" stroke="#C99217" stroke-width="1.15"/>
+              </g>
+              </g>
+              <circle cx="0" cy="0" r="2.4" fill="#F3F6FA" stroke="#C99217" stroke-width="1.25"/>
+            </g>
+          </g>
+          <circle cx="0" cy="0" r="2.8" fill="#F3F6FA" stroke="#C99217" stroke-width="1.35"/>
+        </g>
+      
+        <g transform="translate(23.5, -3.5)">
+          <g transform="rotate(14.0)">
+            <animateTransform attributeName="transform" type="rotate" values="14.0 0 0; 22.0 0 0; 14.0 0 0" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="-18.5" stroke="#0F172A" stroke-width="7.2" stroke-linecap="round"/>
+            <line x1="0" y1="-3" x2="0" y2="-15.5" stroke="#F3F6FA" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+            <g transform="translate(0, -18.5)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="0 0 0; 7.0 0 0; 0 0 0" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="0.66s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="-13.0" stroke="#0F172A" stroke-width="6.0" stroke-linecap="round"/>
+                
+              <g transform="translate(0, -13.0)">
+                <g>
+                  <animateTransform attributeName="transform" type="rotate" values="0 0 0; 7.0 0 0; 0 0 0" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="0.66s" repeatCount="indefinite"/>
+                  <line x1="0" y1="0" x2="0" y2="-9.5" stroke="#0F172A" stroke-width="5.2" stroke-linecap="round"/>
+                  <circle cx="0" cy="-9.5" r="1.9" fill="#E1AB2A"/>
+                </g>
+                <circle cx="0" cy="0" r="1.7" fill="#F3F6FA" stroke="#C99217" stroke-width="1.15"/>
+              </g>
+              </g>
+              <circle cx="0" cy="0" r="2.2" fill="#F3F6FA" stroke="#C99217" stroke-width="1.25"/>
+            </g>
+          </g>
+          <circle cx="0" cy="0" r="2.5" fill="#F3F6FA" stroke="#C99217" stroke-width="1.35"/>
+        </g>
+    </g>
+    
+        </g>
+      </g>
+
+      <!-- Leader connector port -->
+      <circle cx="802" cy="384" r="4.2" fill="#FFFFFF" stroke="#C99217" stroke-width="1.8"/>
+    </g>
+
+    <text x="600" y="538" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#94A3B8" letter-spacing="1.6">HUMANOID EMBODIMENT<tspan dx="10">·</tspan><tspan dx="10">FROM HIGH-LEVEL REASONING TO TACTILE DEXTERITY</tspan></text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="555" rx="16" fill="none" stroke="#D8DEE4" stroke-width="1"/>
+</svg>
