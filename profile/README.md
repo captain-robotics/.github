@@ -1,9 +1,9 @@
 <p align="center">
   <a href="http://www.captain-whu.com/en/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/hero-light.svg" />
-      <img alt="CAPTAIN Robotics — Embodied AI &amp; Robotics, Wuhan University" src="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/hero-light.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/hero-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/hero-light.svg?v=2" />
+      <img alt="CAPTAIN Robotics — Embodied AI &amp; Robotics, Wuhan University" src="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/hero-light.svg?v=2" width="100%" />
     </picture>
   </a>
 </p>
@@ -18,9 +18,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/research-humanoid-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/research-humanoid-light.svg" />
-    <img alt="CAPTAIN Robotics — Four Research Pillars mapped onto a Humanoid Robot: Planning, Manipulation, Locomotion, and Dexterity" src="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/research-humanoid-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/research-humanoid-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/research-humanoid-light.svg?v=2" />
+    <img alt="CAPTAIN Robotics — Four Research Pillars mapped onto a Humanoid Robot: Planning, Manipulation, Locomotion, and Dexterity" src="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/research-humanoid-light.svg?v=2" width="100%" />
   </picture>
 </p>
 
