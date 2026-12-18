@@ -1,16 +1,16 @@
 ---
-name: 功能建议 / 改进讨论
-about: 提出新功能、文档完善、性能改进或公共模块扩展建议
+name: Feature Request / Discussion
+about: Suggest an enhancement, new capability, or documentation improvement
 title: "[Feature] "
 labels: enhancement
 assignees: ""
 ---
 
-## 背景与动机
-你想解决什么问题，或者希望新增什么能力？
+## Motivation
+Describe the problem you want to solve or the capability you would like to add.
 
-## 期望方案
-简述你期望的使用方式、接口形式或目录调整方案。
+## Proposed Solution
+Outline the expected behavior, API design, or workflow change.
 
-## 补充说明
-相关的论文、参考仓库或背景链接（如有）。
+## Additional Context
+Include any relevant papers, reference repositories, or links.

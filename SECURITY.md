@@ -1,31 +1,28 @@
-# 安全规范与泄密应急指南 (Security Policy)
+# Security Policy
 
-本组织（`captain-robotics`）下的仓库默认面向全球公开。请所有成员与贡献者务必遵守以下安全准则。
-
----
-
-## 1. 绝对禁止提交到仓库的内容
-
-- 任何密钥与令牌：API Key（OpenAI / Hugging Face / WandB / 云服务 AK/SK）、GitHub Token、SSH 私钥（`id_rsa` / `.pem`）。
-- 实验室内部基础设施信息：真实内网 IP、端口映射、VPN 配置文件、服务器共享密码、内部管理系统链接。
-- 受限或敏感数据：含真实人脸/车牌/个人信息的未脱敏图片与视频、未获授权的企业横向项目代码、尚未申请保护的涉密专利细节。
-
-> **建议**：所有敏感配置应通过环境变量（如 `.env`，且确保 `.env` 在 `.gitignore` 中）或本地未追踪文件读取；仓库中只提交 `.env.example` 占位模板。
+All repositories under **CAPTAIN Robotics** (`captain-robotics`) are public by default. All members and contributors must follow these security guidelines.
 
 ---
 
-## 2. 如果不小心把密钥或敏感文件推到了 GitHub，怎么办？
+## 1. Strictly Prohibited in Public Repositories
 
-**注意：仅仅删除文件再做一次新 `git commit` 是不够的，Git 历史里依然能看到泄露内容！** 请按以下顺序立即处理：
+- Credentials and secrets: API keys (OpenAI, Hugging Face, WandB, cloud AK/SK), GitHub tokens, SSH/TLS private keys (`id_rsa`, `*.pem`, `*.key`).
+- Internal infrastructure details: real internal server IPs, non-public ports, VPN configs, shared passwords, or internal management URLs.
+- Restricted or sensitive data: unredacted images/videos containing personal privacy data, proprietary partner code, or confidential materials prior to release.
 
-1. **第一步（最优先）：立刻吊销 / 重置泄露的凭证！**
-   - 一旦推送到公开仓库，应假定该密钥在几秒内已被自动化爬虫捕获。立即去对应平台作废旧 Key、修改密码或轮换 Token。
-2. **第二步：联系组织管理员清理 Git 历史**
-   - 使用 [`git-filter-repo`](https://github.com/newren/git-filter-repo) 或 BFG Repo-Cleaner 从所有历史提交中彻底清除该文件，并强制推送覆盖。
-   - 若涉及严重隐私/涉密内容，联系 GitHub Support 请求清除缓存快照。
+> Store local credentials in environment variables or untracked `.env` files listed in `.gitignore`. Only commit sanitized placeholder templates (e.g., `.env.example`).
 
 ---
 
-## 3. 报告安全问题
+## 2. Accidental Secret Leak Response
 
-如在我们的公开仓库中发现安全隐患、敏感信息误泄露或依赖漏洞，请**不要**直接在公开 Issue 中贴出敏感细节。请通过对应仓库的 **Security → Report a vulnerability**（私密漏洞报告）或直接发邮件联系维护者：`ji.wu@whu.edu.cn`。
+**Removing a secret in a follow-up commit does NOT erase it from Git history.** If a credential is pushed by mistake:
+
+1. **Revoke and rotate immediately**: Treat any pushed key or token as compromised within seconds — invalidate it on the provider platform first.
+2. **Purge Git history**: Contact an organization owner to scrub the file from full Git history using [`git-filter-repo`](https://github.com/newren/git-filter-repo) and force-push the cleaned history.
+
+---
+
+## 3. Reporting a Vulnerability
+
+If you discover a security vulnerability or an accidental credential/data exposure in any `captain-robotics` repository, please **do not** disclose sensitive details in a public Issue. Report it privately via GitHub's **Security → Report a vulnerability** feature or email **`ji.wu@whu.edu.cn`**.

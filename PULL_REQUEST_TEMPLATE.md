@@ -1,21 +1,21 @@
-## 变更说明
-简要说明本次 PR 做了什么改动，以及为什么要这样改。
+## Summary
+Briefly explain what this Pull Request changes and why.
 
-- 关联 Issue（如有）：Closes #
+- Related issue (if applicable): Closes #
 
-## 改动类型
-- [ ] 新功能（feat）
-- [ ] Bug 修复（fix）
-- [ ] 文档更新（docs）
-- [ ] 重构 / 清理（refactor / chore）
+## Type of Change
+- [ ] Feature (`feat`)
+- [ ] Bug fix (`fix`)
+- [ ] Documentation (`docs`)
+- [ ] Refactor / Maintenance (`refactor` / `chore`)
 
-## 验证方式
-简述你如何测试了这次改动（例如跑通了哪个脚本、哪条命令或单元测试）：
+## Verification
+Describe how you tested these changes (commands run, benchmarks, or unit tests):
 ```bash
-# 粘贴验证命令
+# Paste verification command(s)
 ```
 
-## 提交前自查（必选）
-- [ ] **无敏感信息**：未包含任何真实服务器 IP、密码、API Key、Token 或未脱敏数据
-- [ ] **无大文件**：未提交权重、数据集、Rosbag、视频或超过 10MB 的二进制文件
-- [ ] **文档同步**：如修改了运行方式或依赖，已同步更新 `README.md` / 依赖文件
+## Pre-Submission Checklist
+- [ ] **No sensitive data**: No real server IPs, passwords, API keys, tokens, or unredacted data included
+- [ ] **No large files**: No model weights, datasets, rosbags, videos, or files > 10 MB committed
+- [ ] **Docs updated**: Updated `README.md` or dependency files if setup or usage changed
