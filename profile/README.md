@@ -27,4 +27,4 @@
 We welcome motivated **Ph.D. / Master's students, undergraduate interns, visiting scholars, and industry collaborators** passionate about advancing **general embodied intelligence**.
 
 - **Email**: [ji.wu@whu.edu.cn](mailto:ji.wu@whu.edu.cn)
-- **Affiliation**: School of Artificial Intelligence, Wuhan University · [CAPTAIN Lab](http://www.captain-whu.com/en/)
+- **Affiliation**: School of Artificial Intelligence, Wuhan University · [CAPTAIN](http://www.captain-whu.com/en/)
