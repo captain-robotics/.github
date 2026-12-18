@@ -41,9 +41,7 @@
 
 ### Open-Source Releases
 
-<!-- AUTO-REPOS:START -->
 *Codebases, benchmarks, and simulation stacks are being open-sourced soon — follow this organization for upcoming releases.*
-<!-- AUTO-REPOS:END -->
 
 ---
 
