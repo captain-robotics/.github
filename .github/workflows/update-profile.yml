@@ -21,18 +21,18 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Update telemetry SVGs and repository table
+      - name: Sync Open-Source Releases table
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/update_org_profile.py --org captain-robotics
 
-      - name: Commit updated profile assets
+      - name: Commit updated README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/README.md profile/assets/telemetry-light.svg profile/assets/telemetry-dark.svg
+          git add profile/README.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore(profile): sync org telemetry and active repositories"
+            git commit -m "chore(profile): sync open-source releases"
             git push
           else
             echo "No profile changes detected."

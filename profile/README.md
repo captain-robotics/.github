@@ -8,28 +8,6 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="http://www.captain-whu.com/en/"><b>CAPTAIN Lab</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/orgs/captain-robotics/repositories"><b>Repositories</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#research-pillars"><b>Research</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#faculty"><b>Faculty</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:ji.wu@whu.edu.cn"><b>Contact</b></a>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/telemetry-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/telemetry-light.svg" />
-    <img alt="CAPTAIN Robotics Organization Telemetry" src="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/telemetry-light.svg" width="100%" />
-  </picture>
-</p>
-
-<br />
-
 ### About
 
 **CAPTAIN Robotics** is the Embodied AI and Robotics group within [CAPTAIN](http://www.captain-whu.com/en/) at the **School of Artificial Intelligence, Wuhan University**. We build generalizable, physically grounded intelligence that bridges perception, reasoning, and real-world robotic execution.
@@ -49,13 +27,13 @@
 <p align="center">
   <sub>
     <b>Explore by Pillar:</b>
-    &nbsp;&nbsp;<a href="https://github.com/orgs/captain-robotics/repositories?q=topic%3Aplanning"><b>01 Planning</b></a>
+    &nbsp;&nbsp;<a href="https://github.com/orgs/captain-robotics/repositories?q=topic%3Aplanning"><b>Planning</b></a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/orgs/captain-robotics/repositories?q=topic%3Amanipulation"><b>02 Manipulation</b></a>
+    <a href="https://github.com/orgs/captain-robotics/repositories?q=topic%3Amanipulation"><b>Manipulation</b></a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/orgs/captain-robotics/repositories?q=topic%3Alocomotion"><b>03 Locomotion</b></a>
+    <a href="https://github.com/orgs/captain-robotics/repositories?q=topic%3Alocomotion"><b>Locomotion</b></a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/orgs/captain-robotics/repositories?q=topic%3Adexterity"><b>04 Dexterity</b></a>
+    <a href="https://github.com/orgs/captain-robotics/repositories?q=topic%3Adexterity"><b>Dexterity</b></a>
   </sub>
 </p>
 

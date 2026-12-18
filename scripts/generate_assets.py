@@ -1,13 +1,11 @@
 #!/usr/bin/env python3
 """
-Generate the complete CAPTAIN Robotics animated SVG design system
+Generate the streamlined CAPTAIN Robotics animated SVG assets
 for GitHub Organization Profile (.github/profile/README.md).
 
 Produces crisp, zero-JS, native SMIL-animated light & dark SVGs:
-  - hero-{light,dark}.svg                  (1200 x 350)  CR logo with 10-tooth CNC spur gear
-  - telemetry-{light,dark}.svg             (1200 x 84)   Auto-synced org telemetry bar
-  - research-humanoid-{light,dark}.svg     (1200 x 560)  Humanoid robot + 4 animated pillar viewports
-  - card-{planning,manipulation,locomotion,dexterous}-{light,dark}.svg (588 x 216)
+  - hero-{light,dark}.svg              (1200 x 268)  Clean CR 10-tooth CNC spur gear + bold wordmark
+  - research-humanoid-{light,dark}.svg (1200 x 512)  Humanoid + 4 clean large-type animated cards
 """
 
 from __future__ import annotations
@@ -15,7 +13,6 @@ from __future__ import annotations
 import json
 import math
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -52,11 +49,6 @@ THEMES = {
         "gold_bright": "#E1AB2A",
         "gold_soft": "#FEF6E2",
         "gold_border": "#E8C97A",
-        "pill_bg": "#F1F5F9",
-        "pill_border": "#DCE4EE",
-        "green": "#10B981",
-        "green_ring": "#34D399",
-        "footer_bg": "#F8FAFC",
     },
     "dark": {
         "bg_top": "#0D1117",
@@ -84,11 +76,6 @@ THEMES = {
         "gold_bright": "#F6CA5E",
         "gold_soft": "#28200D",
         "gold_border": "#73581B",
-        "pill_bg": "#161E2E",
-        "pill_border": "#263248",
-        "green": "#34D399",
-        "green_ring": "#6EE7B7",
-        "footer_bg": "#0B0F16",
     },
 }
 
@@ -101,7 +88,7 @@ def gear_path(
     tooth_base: float = 0.58,
     tooth_tip: float = 0.36,
 ) -> str:
-    """Build an authentic CNC involute-proportioned spur gear (50/50 pitch ratio, meaty body)."""
+    """Authentic CNC involute-proportioned spur gear (50/50 pitch ratio, meaty body)."""
     step = 2.0 * math.pi / num_teeth
     half_base = step * tooth_base / 2.0
     half_tip = step * tooth_tip / 2.0
@@ -143,84 +130,81 @@ def circle_subpath(cx: float, cy: float, r: float) -> str:
 
 
 # =============================================================================
-# Reusable Animated Kinematic Stage Drawings (canonical 196 x 154 space: x=0..196, y=0..154)
-# Can be placed cleanly inside BOTH standalone cards AND the unified Humanoid diagram!
+# Animated Kinematic Illustrations (canonical 180 x 160 box, centered cleanly!)
 # =============================================================================
 
-def stage_art_planning(t: dict, uid: str) -> str:
-    path_d = "M 26 132 C 52 130, 62 104, 84 86 C 106 68, 116 34, 170 18"
+def stage_art_planning(t: dict) -> str:
+    path_d = "M 22 134 C 48 132, 58 106, 80 86 C 102 66, 114 36, 158 22"
     return f'''
-    <rect x="32" y="30" width="44" height="34" rx="5" fill="{t['obs_fill']}" stroke="{t['obs_stroke']}" stroke-width="1.3"/>
-    <line x1="40" y1="38" x2="68" y2="56" stroke="{t['obs_stroke']}" stroke-width="0.9" opacity="0.65"/>
-    <line x1="40" y1="56" x2="68" y2="38" stroke="{t['obs_stroke']}" stroke-width="0.9" opacity="0.65"/>
+    <rect x="24" y="30" width="42" height="34" rx="5" fill="{t['obs_fill']}" stroke="{t['obs_stroke']}" stroke-width="1.4"/>
+    <line x1="32" y1="38" x2="58" y2="56" stroke="{t['obs_stroke']}" stroke-width="0.9" opacity="0.65"/>
+    <line x1="32" y1="56" x2="58" y2="38" stroke="{t['obs_stroke']}" stroke-width="0.9" opacity="0.65"/>
 
-    <rect x="118" y="80" width="52" height="42" rx="5" fill="{t['obs_fill']}" stroke="{t['obs_stroke']}" stroke-width="1.3"/>
-    <line x1="126" y1="88" x2="162" y2="114" stroke="{t['obs_stroke']}" stroke-width="0.9" opacity="0.65"/>
-    <line x1="126" y1="114" x2="162" y2="88" stroke="{t['obs_stroke']}" stroke-width="0.9" opacity="0.65"/>
+    <rect x="108" y="84" width="48" height="40" rx="5" fill="{t['obs_fill']}" stroke="{t['obs_stroke']}" stroke-width="1.4"/>
+    <line x1="116" y1="92" x2="148" y2="116" stroke="{t['obs_stroke']}" stroke-width="0.9" opacity="0.65"/>
+    <line x1="116" y1="116" x2="148" y2="92" stroke="{t['obs_stroke']}" stroke-width="0.9" opacity="0.65"/>
 
-    <g stroke="{t['ink_faint']}" stroke-width="1.15" stroke-opacity="0.55" fill="none">
-      <path d="M 26 132 L 48 96 L 32 78"/>
-      <path d="M 48 96 L 84 86 L 96 120 L 112 130"/>
-      <path d="M 84 86 L 94 46 L 124 28"/>
-      <path d="M 94 46 L 90 14 L 130 10"/>
-      <path d="M 96 120 L 72 140"/>
-      <path d="M 124 28 L 150 52 L 176 46"/>
+    <g stroke="{t['ink_faint']}" stroke-width="1.2" stroke-opacity="0.55" fill="none">
+      <path d="M 22 134 L 44 98 L 28 80"/>
+      <path d="M 44 98 L 80 86 L 92 122 L 106 132"/>
+      <path d="M 80 86 L 88 46 L 118 30"/>
+      <path d="M 88 46 L 84 16 L 122 12"/>
+      <path d="M 92 122 L 68 142"/>
+      <path d="M 118 30 L 142 54 L 164 48"/>
     </g>
     <g fill="{t['ink_faint']}" opacity="0.72">
-      <circle cx="48" cy="96" r="2.2"/><circle cx="32" cy="78" r="1.8"/>
-      <circle cx="84" cy="86" r="2.5"/><circle cx="96" cy="120" r="2"/>
-      <circle cx="94" cy="46" r="2.2"/><circle cx="124" cy="28" r="2.2"/>
-      <circle cx="90" cy="14" r="1.8"/><circle cx="150" cy="52" r="1.8"/>
+      <circle cx="44" cy="98" r="2.2"/><circle cx="28" cy="80" r="1.8"/>
+      <circle cx="80" cy="86" r="2.6"/><circle cx="92" cy="122" r="2"/>
+      <circle cx="88" cy="46" r="2.2"/><circle cx="118" cy="30" r="2.2"/>
+      <circle cx="84" cy="16" r="1.8"/><circle cx="142" cy="54" r="1.8"/>
     </g>
 
-    <path d="{path_d}" fill="none" stroke="{t['gold']}" stroke-width="2.6" stroke-opacity="0.34" stroke-linecap="round"/>
-    <path d="{path_d}" fill="none" stroke="{t['gold_bright']}" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="48 180" stroke-dashoffset="228">
+    <path d="{path_d}" fill="none" stroke="{t['gold']}" stroke-width="2.8" stroke-opacity="0.34" stroke-linecap="round"/>
+    <path d="{path_d}" fill="none" stroke="{t['gold_bright']}" stroke-width="3" stroke-linecap="round" stroke-dasharray="48 180" stroke-dashoffset="228">
       <animate attributeName="stroke-dashoffset" from="228" to="0" dur="4.2s" repeatCount="indefinite"/>
     </path>
 
-    <circle cx="26" cy="132" r="5.2" fill="{t['ink']}"/><circle cx="26" cy="132" r="2.2" fill="{t['stage_bg']}"/>
-    <text x="14" y="148" font-family="{FONT_MONO}" font-size="10" fill="{t['ink_subtle']}">q₀</text>
+    <circle cx="22" cy="134" r="5.5" fill="{t['ink']}"/><circle cx="22" cy="134" r="2.3" fill="{t['stage_bg']}"/>
 
-    <circle cx="170" cy="18" r="5.5" fill="none" stroke="{t['gold']}" stroke-width="1.6">
-      <animate attributeName="r" values="6;15;6" dur="4.2s" repeatCount="indefinite"/>
+    <circle cx="158" cy="22" r="6" fill="none" stroke="{t['gold']}" stroke-width="1.6">
+      <animate attributeName="r" values="6;16;6" dur="4.2s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.82;0.05;0.82" dur="4.2s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="170" cy="18" r="5" fill="{t['gold']}"/>
-    <text x="172" y="34" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{t['gold']}">q*</text>
+    <circle cx="158" cy="22" r="5.2" fill="{t['gold']}"/>
 
-    <circle r="4.2" fill="{t['gold_bright']}" stroke="{t['stage_bg']}" stroke-width="1.3" opacity="0">
+    <circle r="4.4" fill="{t['gold_bright']}" stroke="{t['stage_bg']}" stroke-width="1.3" opacity="0">
       <set attributeName="opacity" to="1" begin="0s"/>
       <animateMotion dur="4.2s" repeatCount="indefinite" path="{path_d}"/>
     </circle>
     '''
 
 
-def stage_art_manipulation(t: dict, uid: str) -> str:
+def stage_art_manipulation(t: dict) -> str:
     return f'''
-    <line x1="12" y1="132" x2="184" y2="132" stroke="{t['ink_faint']}" stroke-width="1.4"/>
-    <line x1="115" y1="132" x2="115" y2="138" stroke="{t['gold']}" stroke-width="1.4"/>
-    <line x1="155" y1="132" x2="155" y2="138" stroke="{t['gold']}" stroke-width="1.4"/>
+    <line x1="12" y1="130" x2="168" y2="130" stroke="{t['ink_faint']}" stroke-width="1.5"/>
+    <line x1="108" y1="130" x2="108" y2="136" stroke="{t['gold']}" stroke-width="1.5"/>
+    <line x1="148" y1="130" x2="148" y2="136" stroke="{t['gold']}" stroke-width="1.5"/>
 
-    <path d="M 46 38 A 92 92 0 0 1 164 98" fill="none" stroke="{t['gold']}" stroke-width="1.1" stroke-dasharray="3 5" opacity="0.48"/>
+    <path d="M 38 36 A 92 92 0 0 1 156 96" fill="none" stroke="{t['gold']}" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.48"/>
 
     <g>
-      <rect x="125" y="112" width="20" height="20" rx="3" fill="{t['gold_soft']}" stroke="{t['gold']}" stroke-width="2"/>
-      <circle cx="135" cy="122" r="2.4" fill="{t['gold']}"/>
-      <rect x="121" y="108" width="28" height="28" rx="5" fill="none" stroke="{t['gold']}" stroke-width="1.1" opacity="0">
+      <rect x="118" y="109" width="21" height="21" rx="3" fill="{t['gold_soft']}" stroke="{t['gold']}" stroke-width="2.1"/>
+      <circle cx="128.5" cy="119.5" r="2.5" fill="{t['gold']}"/>
+      <rect x="114" y="105" width="29" height="29" rx="5" fill="none" stroke="{t['gold']}" stroke-width="1.2" opacity="0">
         <animate attributeName="opacity" values="0;0.65;0" keyTimes="0;0.5;1" dur="5.2s" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <path d="M 26 132 L 32 116 L 60 116 L 66 132 Z" fill="{t['ink']}"/>
+    <path d="M 19 130 L 25 114 L 53 114 L 59 130 Z" fill="{t['ink']}"/>
 
-    <g transform="translate(46, 116)">
+    <g transform="translate(39, 114)">
       <g>
         <animateTransform attributeName="transform" type="rotate"
           values="-6 0 0; 10 0 0; -6 0 0"
           keyTimes="0; 0.5; 1"
           calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1"
           dur="5.2s" repeatCount="indefinite"/>
-        <line x1="0" y1="0" x2="34" y2="-56" stroke="{t['ink']}" stroke-width="10.5" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="34" y2="-56" stroke="{t['ink']}" stroke-width="11" stroke-linecap="round"/>
         <line x1="0" y1="0" x2="34" y2="-56" stroke="{t['stage_bg']}" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>
         <g transform="translate(34, -56)">
           <g>
@@ -229,7 +213,7 @@ def stage_art_manipulation(t: dict, uid: str) -> str:
               keyTimes="0; 0.5; 1"
               calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1"
               dur="5.2s" repeatCount="indefinite"/>
-            <line x1="0" y1="0" x2="54" y2="18" stroke="{t['ink']}" stroke-width="8.5" stroke-linecap="round"/>
+            <line x1="0" y1="0" x2="54" y2="18" stroke="{t['ink']}" stroke-width="9" stroke-linecap="round"/>
             <line x1="0" y1="0" x2="54" y2="18" stroke="{t['stage_bg']}" stroke-width="1.6" stroke-linecap="round" opacity="0.65"/>
             <g transform="translate(54, 18)">
               <g>
@@ -240,31 +224,32 @@ def stage_art_manipulation(t: dict, uid: str) -> str:
                   dur="5.2s" repeatCount="indefinite"/>
                 <rect x="-12" y="4" width="24" height="5" rx="2" fill="{t['ink']}"/>
                 <g>
-                  <path d="M -11 9 L -11 22 L -8 24" fill="none" stroke="{t['gold']}" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M -11 9 L -11 22 L -8 24" fill="none" stroke="{t['gold']}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
                   <animateTransform attributeName="transform" type="translate" values="-2.5 0; 1.2 0; -2.5 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="5.2s" repeatCount="indefinite"/>
                 </g>
                 <g>
-                  <path d="M 11 9 L 11 22 L 8 24" fill="none" stroke="{t['gold']}" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M 11 9 L 11 22 L 8 24" fill="none" stroke="{t['gold']}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
                   <animateTransform attributeName="transform" type="translate" values="2.5 0; -1.2 0; 2.5 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="5.2s" repeatCount="indefinite"/>
                 </g>
               </g>
-              <circle cx="0" cy="0" r="5.2" fill="{t['stage_bg']}" stroke="{t['gold']}" stroke-width="2.3"/>
+              <circle cx="0" cy="0" r="5.4" fill="{t['stage_bg']}" stroke="{t['gold']}" stroke-width="2.4"/>
             </g>
           </g>
-          <circle cx="0" cy="0" r="6.8" fill="{t['stage_bg']}" stroke="{t['gold']}" stroke-width="2.5"/>
-          <circle cx="0" cy="0" r="2.3" fill="{t['gold']}"/>
+          <circle cx="0" cy="0" r="7" fill="{t['stage_bg']}" stroke="{t['gold']}" stroke-width="2.6"/>
+          <circle cx="0" cy="0" r="2.4" fill="{t['gold']}"/>
         </g>
       </g>
-      <circle cx="0" cy="0" r="7.2" fill="{t['stage_bg']}" stroke="{t['ink']}" stroke-width="2.6"/>
+      <circle cx="0" cy="0" r="7.4" fill="{t['stage_bg']}" stroke="{t['ink']}" stroke-width="2.6"/>
       <circle cx="0" cy="0" r="2.6" fill="{t['gold']}"/>
     </g>
     '''
 
 
 def stage_art_locomotion(t: dict, uid: str) -> str:
-    period, y0, amp1, amp2 = 84.0, 68.0, 32.0, 26.0
+    """Clean, centered dual-leg gait phase waves (no L/R bar clutter!)."""
+    period, y0, amp1, amp2 = 80.0, 80.0, 38.0, 30.0
 
-    def wave_path(phase: float, amp: float, x_start: float = 12.0, periods: int = 3) -> str:
+    def wave_path(phase: float, amp: float, x_start: float = 10.0, periods: int = 3) -> str:
         pts = []
         for i in range(48 * periods + 1):
             frac = i / 48.0
@@ -276,8 +261,8 @@ def stage_art_locomotion(t: dict, uid: str) -> str:
 
     w_left = wave_path(0.0, amp1)
     w_right = wave_path(math.pi, amp2)
-    w_right_area = w_right + f" L {12.0 + 3*period:.1f} {y0:.1f} L 12.0 {y0:.1f} Z"
-    frac0 = (98.0 - 12.0) / period
+    w_right_area = w_right + f" L {10.0 + 3*period:.1f} {y0:.1f} L 10.0 {y0:.1f} Z"
+    frac0 = (90.0 - 10.0) / period
     vals_l, vals_r = [], []
     for i in range(25):
         u = i / 24.0
@@ -287,77 +272,47 @@ def stage_art_locomotion(t: dict, uid: str) -> str:
         vals_r.append(f"{y0 - amp2 * (0.85 * math.sin(ang_r) + 0.15 * math.sin(2.0 * ang_r)):.1f}")
 
     return f'''
-    <defs><clipPath id="wclip-{uid}"><rect x="12" y="10" width="172" height="114"/></clipPath></defs>
-    <line x1="12" y1="{y0:.0f}" x2="184" y2="{y0:.0f}" stroke="{t['grid_dot']}" stroke-width="1.1" stroke-dasharray="3 4"/>
-    <line x1="98" y1="12" x2="98" y2="122" stroke="{t['gold']}" stroke-width="1.1" stroke-opacity="0.4" stroke-dasharray="2 3"/>
+    <defs><clipPath id="wclip-{uid}"><rect x="10" y="16" width="160" height="128"/></clipPath></defs>
+    <line x1="10" y1="{y0:.0f}" x2="170" y2="{y0:.0f}" stroke="{t['grid_dot']}" stroke-width="1.2" stroke-dasharray="3 4"/>
+    <line x1="90" y1="22" x2="90" y2="138" stroke="{t['gold']}" stroke-width="1.2" stroke-opacity="0.42" stroke-dasharray="2 3"/>
 
     <g clip-path="url(#wclip-{uid})">
       <g>
-        <path d="{w_right_area}" fill="{t['gold']}" opacity="0.09"/>
-        <path d="{w_left}" fill="none" stroke="{t['ink']}" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="{w_right}" fill="none" stroke="{t['gold_bright']}" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="{w_right_area}" fill="{t['gold']}" opacity="0.1"/>
+        <path d="{w_left}" fill="none" stroke="{t['ink']}" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="{w_right}" fill="none" stroke="{t['gold_bright']}" stroke-width="2.8" stroke-linecap="round"/>
         <animateTransform attributeName="transform" type="translate" from="0 0" to="-{period:.1f} 0" dur="3.4s" repeatCount="indefinite"/>
       </g>
     </g>
 
-    <circle cx="98" cy="{vals_l[0]}" r="4.6" fill="{t['ink']}" stroke="{t['stage_bg']}" stroke-width="1.6">
+    <circle cx="90" cy="{vals_l[0]}" r="5.2" fill="{t['ink']}" stroke="{t['stage_bg']}" stroke-width="1.8">
       <animate attributeName="cy" values="{';'.join(vals_l)}" dur="3.4s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="98" cy="{vals_r[0]}" r="4.6" fill="{t['gold_bright']}" stroke="{t['stage_bg']}" stroke-width="1.6">
+    <circle cx="90" cy="{vals_r[0]}" r="5.2" fill="{t['gold_bright']}" stroke="{t['stage_bg']}" stroke-width="1.8">
       <animate attributeName="cy" values="{';'.join(vals_r)}" dur="3.4s" repeatCount="indefinite"/>
     </circle>
-
-    <g transform="translate(16, 134)">
-      <text x="0" y="9" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" fill="{t['ink_subtle']}">L</text>
-      <rect x="14" y="2" width="60" height="6.5" rx="3.2" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="0.9"/>
-      <rect x="14" y="2" width="60" height="6.5" rx="3.2" fill="{t['ink']}">
-        <animate attributeName="opacity" values="0.9;0.15;0.9" dur="3.4s" repeatCount="indefinite"/>
-      </rect>
-      <text x="90" y="9" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" fill="{t['gold']}">R</text>
-      <rect x="104" y="2" width="60" height="6.5" rx="3.2" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="0.9"/>
-      <rect x="104" y="2" width="60" height="6.5" rx="3.2" fill="{t['gold']}">
-        <animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.4s" repeatCount="indefinite"/>
-      </rect>
-    </g>
     '''
 
 
-def build_anthropomorphic_hand_svg(
-    t: dict,
-    cx: float,
-    cy: float,
-    scale: float = 1.0,
-    animated: bool = True,
-) -> str:
-    """Sleek 5-finger anthropomorphic robotic dexterous hand (thumb + 4 natural fingers)."""
+def stage_art_dexterous(t: dict) -> str:
+    """Sleek 5-finger anthropomorphic robotic dexterous hand centered cleanly in 180 x 160."""
 
     def finger_chain(
-        bx: float,
-        by: float,
-        base_deg: float,
-        seg1: float,
-        seg2: float,
-        seg3: float,
-        width: float,
-        flex1: float,
-        flex2: float,
-        begin_s: float,
+        bx: float, by: float, base_deg: float,
+        seg1: float, seg2: float, seg3: float,
+        width: float, flex1: float, flex2: float, begin_s: float,
     ) -> str:
         anim1 = (
             f'<animateTransform attributeName="transform" type="rotate" '
             f'values="{base_deg:.1f} 0 0; {base_deg + flex1:.1f} 0 0; {base_deg:.1f} 0 0" '
             f'keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" '
             f'dur="4.8s" begin="{begin_s:.2f}s" repeatCount="indefinite"/>'
-            if animated
-            else ""
         )
         anim2 = (
             f'<animateTransform attributeName="transform" type="rotate" '
             f'values="0 0 0; {flex2:.1f} 0 0; 0 0 0" '
             f'keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" '
             f'dur="4.8s" begin="{begin_s:.2f}s" repeatCount="indefinite"/>'
-            if animated
-            else ""
         )
         w1, w2, w3 = width, width * 0.84, width * 0.72
         if seg3 > 0:
@@ -368,7 +323,7 @@ def build_anthropomorphic_hand_svg(
                   <line x1="0" y1="0" x2="0" y2="{-seg3:.1f}" stroke="{t['ink']}" stroke-width="{w3:.1f}" stroke-linecap="round"/>
                   <circle cx="0" cy="{-seg3:.1f}" r="{w3 * 0.36:.1f}" fill="{t['gold_bright']}"/>
                 </g>
-                <circle cx="0" cy="0" r="{w2 * 0.28:.1f}" fill="{t['stage_bg']}" stroke="{t['gold']}" stroke-width="1.15"/>
+                <circle cx="0" cy="0" r="{w2 * 0.28:.1f}" fill="{t['stage_bg']}" stroke="{t['gold']}" stroke-width="1.2"/>
               </g>'''
         else:
             distal_block = f'<circle cx="0" cy="{-seg2:.1f}" r="{w2 * 0.36:.1f}" fill="{t["gold_bright"]}"/>'
@@ -385,10 +340,10 @@ def build_anthropomorphic_hand_svg(
                 <line x1="0" y1="0" x2="0" y2="{-seg2:.1f}" stroke="{t['ink']}" stroke-width="{w2:.1f}" stroke-linecap="round"/>
                 {distal_block}
               </g>
-              <circle cx="0" cy="0" r="{w1 * 0.30:.1f}" fill="{t['stage_bg']}" stroke="{t['gold']}" stroke-width="1.25"/>
+              <circle cx="0" cy="0" r="{w1 * 0.30:.1f}" fill="{t['stage_bg']}" stroke="{t['gold']}" stroke-width="1.3"/>
             </g>
           </g>
-          <circle cx="0" cy="0" r="{w1 * 0.35:.1f}" fill="{t['stage_bg']}" stroke="{t['gold']}" stroke-width="1.35"/>
+          <circle cx="0" cy="0" r="{w1 * 0.35:.1f}" fill="{t['stage_bg']}" stroke="{t['gold']}" stroke-width="1.4"/>
         </g>'''
 
     thumb = finger_chain(-25.5, 18.0, -48.0, 22.0, 17.5, 0.0, 9.2, 12.0, 10.0, 0.00)
@@ -397,19 +352,12 @@ def build_anthropomorphic_hand_svg(
     ring_f = finger_chain(10.5, -10.5, 6.0, 24.0, 16.5, 11.5, 8.0, 6.5, 6.0, 0.50)
     pinky_f = finger_chain(23.5, -3.5, 14.0, 18.5, 13.0, 9.5, 7.2, 8.0, 7.0, 0.66)
 
-    tactile_halo = (
-        f'''
+    return f'''
+    <g transform="translate(96, 94) scale(1.12)">
       <circle cx="-4" cy="-64" r="14" fill="none" stroke="{t['gold']}" stroke-width="1" opacity="0">
         <animate attributeName="r" values="8;26;8" dur="4.8s" begin="0.3s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0.5;0;0.5" dur="4.8s" begin="0.3s" repeatCount="indefinite"/>
-      </circle>'''
-        if animated
-        else ""
-    )
-
-    return f'''
-    <g transform="translate({cx:.1f}, {cy:.1f}) scale({scale:.3f})">
-      {tactile_halo}
+      </circle>
       <path d="M -25 18
                C -29 6, -27 -6, -21 -12
                C -12 -16, 12 -16, 23 -6
@@ -437,12 +385,9 @@ def build_anthropomorphic_hand_svg(
     '''
 
 
-def stage_art_dexterous(t: dict, uid: str) -> str:
-    return build_anthropomorphic_hand_svg(t, cx=104.0, cy=90.0, scale=1.08, animated=True)
-
-
 # =============================================================================
-# 1. Hero Banner (1200 x 350)
+# 1. Streamlined Minimalist Hero Banner (1200 x 268)
+#    No eyebrow, no sub-caption, no bottom footer bar — bold, airy, larger typography!
 # =============================================================================
 
 def build_hero(theme_name: str, cr_data: dict) -> str:
@@ -455,16 +400,16 @@ def build_hero(theme_name: str, cr_data: dict) -> str:
     r_path_with_hole = r_path_solid + circle_subpath(gcx, gcy, hole_r)
     g_path = gear_path(num_teeth=10, r_outer=31.5, r_root=24.8, r_bore=9.2)
 
-    cx_ret, cy_ret = 204.0, 146.0
-    scale = 0.305
+    cx_ret, cy_ret = 196.0, 134.0
+    scale = 0.30
     tx = cx_ret - 511.0 * scale
     ty = cy_ret - 511.0 * scale
 
     ticks = []
     for deg in range(0, 360, 15):
         rad = math.radians(deg)
-        r1 = 116 if deg % 90 == 0 else (120 if deg % 45 == 0 else 123)
-        r2 = 128
+        r1 = 109 if deg % 90 == 0 else (113 if deg % 45 == 0 else 116)
+        r2 = 120
         x1, y1 = cx_ret + r1 * math.cos(rad), cy_ret + r1 * math.sin(rad)
         x2, y2 = cx_ret + r2 * math.cos(rad), cy_ret + r2 * math.sin(rad)
         stroke = t["gold"] if deg % 90 == 0 else t["grid_dot"]
@@ -474,9 +419,9 @@ def build_hero(theme_name: str, cr_data: dict) -> str:
         )
     ticks_svg = "\n      ".join(ticks)
 
-    traj_d = "M 1004 274 C 1036 236, 1054 176, 1094 134 C 1126 101, 1152 84, 1184 54"
+    traj_d = "M 1036 244 C 1064 208, 1082 156, 1116 118 C 1142 90, 1162 72, 1188 46"
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="CAPTAIN Robotics — Embodied AI and Robotics Group, Wuhan University">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="1200" height="268" role="img" aria-label="CAPTAIN Robotics — Generalizable, physically grounded intelligence for real-world robots">
   <defs>
     <linearGradient id="bg-{theme_name}" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="{t['bg_top']}"/>
@@ -487,45 +432,47 @@ def build_hero(theme_name: str, cr_data: dict) -> str:
       <stop offset="100%" stop-color="{t['gold']}"/>
     </linearGradient>
     <linearGradient id="rule-fade-{theme_name}" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="{t['gold']}" stop-opacity="0.85"/>
-      <stop offset="28%" stop-color="{t['divider']}" stop-opacity="0.85"/>
+      <stop offset="0%" stop-color="{t['gold']}" stop-opacity="0.88"/>
+      <stop offset="30%" stop-color="{t['divider']}" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="{t['divider']}" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="grid-mask-grad-{theme_name}" cx="78%" cy="42%" r="68%">
+    <radialGradient id="grid-mask-grad-{theme_name}" cx="78%" cy="48%" r="68%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
       <stop offset="62%" stop-color="#ffffff" stop-opacity="0.48"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0.12"/>
     </radialGradient>
     <mask id="grid-fade-{theme_name}">
-      <rect x="0" y="0" width="1200" height="292" fill="url(#grid-mask-grad-{theme_name})"/>
+      <rect x="0" y="0" width="1200" height="268" fill="url(#grid-mask-grad-{theme_name})"/>
     </mask>
     <pattern id="bp-grid-{theme_name}" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M 24 0 L 0 0 0 24" fill="none" stroke="{t['grid']}" stroke-width="0.7"/>
       <circle cx="0" cy="0" r="0.9" fill="{t['grid_dot']}"/>
     </pattern>
     <clipPath id="hero-clip-{theme_name}">
-      <rect x="0.5" y="0.5" width="1199" height="349" rx="16"/>
+      <rect x="0.5" y="0.5" width="1199" height="267" rx="16"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#hero-clip-{theme_name})">
-    <rect x="0" y="0" width="1200" height="350" fill="url(#bg-{theme_name})"/>
-    <rect x="0" y="0" width="1200" height="292" fill="url(#bp-grid-{theme_name})" mask="url(#grid-fade-{theme_name})"/>
+    <rect x="0" y="0" width="1200" height="268" fill="url(#bg-{theme_name})"/>
+    <rect x="0" y="0" width="1200" height="268" fill="url(#bp-grid-{theme_name})" mask="url(#grid-fade-{theme_name})"/>
 
+    <!-- Subtle corner registration marks -->
     <g stroke="{t['grid_dot']}" stroke-width="1" fill="none" opacity="0.85">
       <path d="M 18 28 L 18 18 L 28 18"/>
       <path d="M 1182 28 L 1182 18 L 1172 18"/>
-      <line x1="1156" y1="34" x2="1168" y2="34"/>
-      <line x1="1162" y1="28" x2="1162" y2="40"/>
+      <path d="M 18 240 L 18 250 L 28 250"/>
+      <path d="M 1182 240 L 1182 250 L 1172 250"/>
     </g>
 
-    <g opacity="0.88">
-      <circle cx="1138" cy="158" r="134" fill="none" stroke="{t['divider']}" stroke-width="1" stroke-dasharray="4 7"/>
-      <circle cx="1138" cy="158" r="86" fill="none" stroke="{t['divider']}" stroke-width="0.8" stroke-dasharray="2 6"/>
-      <line x1="1094" y1="120" x2="1094" y2="148" stroke="{t['grid_dot']}" stroke-width="0.9"/>
-      <line x1="1080" y1="134" x2="1108" y2="134" stroke="{t['grid_dot']}" stroke-width="0.9"/>
-      <circle cx="1094" cy="134" r="3" fill="none" stroke="{t['gold']}" stroke-width="1.2" opacity="0.75"/>
-      <text x="1104" y="149" font-family="{FONT_MONO}" font-size="9" fill="{t['ink_faint']}" letter-spacing="1">SE(3)</text>
+    <!-- Right-side subtle SE(3) spline (cleanly clear of larger typography) -->
+    <g opacity="0.85">
+      <circle cx="1154" cy="136" r="126" fill="none" stroke="{t['divider']}" stroke-width="1" stroke-dasharray="4 7"/>
+      <circle cx="1154" cy="136" r="80" fill="none" stroke="{t['divider']}" stroke-width="0.8" stroke-dasharray="2 6"/>
+      <line x1="1116" y1="104" x2="1116" y2="132" stroke="{t['grid_dot']}" stroke-width="0.9"/>
+      <line x1="1102" y1="118" x2="1130" y2="118" stroke="{t['grid_dot']}" stroke-width="0.9"/>
+      <circle cx="1116" cy="118" r="3" fill="none" stroke="{t['gold']}" stroke-width="1.2" opacity="0.75"/>
+      <text x="1126" y="133" font-family="{FONT_MONO}" font-size="9" fill="{t['ink_faint']}" letter-spacing="1">SE(3)</text>
 
       <path d="{traj_d}" fill="none" stroke="{t['gold']}" stroke-width="1.4" stroke-opacity="0.24" stroke-linecap="round"/>
       <path d="{traj_d}" fill="none" stroke="url(#gold-grad-{theme_name})" stroke-width="2" stroke-linecap="round" stroke-dasharray="52 300" stroke-dashoffset="352">
@@ -542,11 +489,12 @@ def build_hero(theme_name: str, cr_data: dict) -> str:
       </circle>
     </g>
 
+    <!-- Left Focal Zone: Calibration Reticle + Exact Vector CR + Rotating 10-Tooth Spur Gear -->
     <g>
       <g transform="translate({cx_ret:.0f}, {cy_ret:.0f})">
         <g>
-          <circle cx="0" cy="0" r="134" fill="none" stroke="{t['divider']}" stroke-width="1" stroke-dasharray="6 8"/>
-          <circle cx="0" cy="0" r="134" fill="none" stroke="{t['gold']}" stroke-width="1.5" stroke-dasharray="24 818" stroke-linecap="round" opacity="0.78"/>
+          <circle cx="0" cy="0" r="126" fill="none" stroke="{t['divider']}" stroke-width="1" stroke-dasharray="6 8"/>
+          <circle cx="0" cy="0" r="126" fill="none" stroke="{t['gold']}" stroke-width="1.5" stroke-dasharray="24 768" stroke-linecap="round" opacity="0.78"/>
           <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="56s" repeatCount="indefinite"/>
         </g>
       </g>
@@ -564,56 +512,30 @@ def build_hero(theme_name: str, cr_data: dict) -> str:
       </g>
     </g>
 
-    <line x1="384" y1="46" x2="384" y2="246" stroke="{t['divider']}" stroke-width="1"/>
-    <rect x="381.5" y="143.5" width="5" height="5" transform="rotate(45 384 146)" fill="{t['gold']}"/>
+    <!-- Vertical architectural hairline divider -->
+    <line x1="364" y1="42" x2="364" y2="226" stroke="{t['divider']}" stroke-width="1"/>
+    <rect x="361.5" y="131.5" width="5" height="5" transform="rotate(45 364 134)" fill="{t['gold']}"/>
 
+    <!-- Bold, Enlarged Centered Editorial Typography -->
     <g>
-      <rect x="424" y="75" width="6" height="6" rx="1" fill="{t['gold']}"/>
-      <text x="440" y="82" font-family="{FONT_MONO}" font-size="11.5" font-weight="600" fill="{t['ink_subtle']}" letter-spacing="2.2">WUHAN UNIVERSITY<tspan dx="10" fill="{t['ink_faint']}">·</tspan><tspan dx="10">SCHOOL OF ARTIFICIAL INTELLIGENCE</tspan></text>
+      <text x="406" y="126" font-family="{FONT_SANS}" font-size="60" font-weight="800" fill="{t['ink']}" letter-spacing="1.2">CAPTAIN<tspan font-weight="300" fill="{t['ink_mid']}" dx="16" letter-spacing="4.5">ROBOTICS</tspan></text>
 
-      <text x="422" y="150" font-family="{FONT_SANS}" font-size="52" font-weight="800" fill="{t['ink']}" letter-spacing="1.2">CAPTAIN<tspan font-weight="300" fill="{t['ink_mid']}" dx="14" letter-spacing="4">ROBOTICS</tspan></text>
+      <rect x="408" y="148" width="76" height="3.2" rx="1.6" fill="url(#gold-grad-{theme_name})"/>
+      <line x1="494" y1="149.6" x2="1010" y2="149.6" stroke="url(#rule-fade-{theme_name})" stroke-width="1"/>
 
-      <rect x="424" y="170" width="64" height="3" rx="1.5" fill="url(#gold-grad-{theme_name})"/>
-      <line x1="496" y1="171.5" x2="980" y2="171.5" stroke="url(#rule-fade-{theme_name})" stroke-width="1"/>
-
-      <text x="424" y="210" font-family="{FONT_SANS}" font-size="18" font-weight="400" fill="{t['ink_mid']}">Generalizable, physically grounded intelligence for real-world robots.</text>
-      <text x="424" y="239" font-family="{FONT_MONO}" font-size="12" fill="{t['ink_subtle']}" letter-spacing="0.8">Embodied AI &amp; Robotics Group<tspan dx="10" fill="{t['ink_faint']}">//</tspan><tspan dx="10">CAPTAIN Lab</tspan></text>
+      <text x="408" y="192" font-family="{FONT_SANS}" font-size="20.5" font-weight="400" fill="{t['ink_mid']}">Generalizable, physically grounded intelligence for real-world robots.</text>
     </g>
-
-    <rect x="0" y="292" width="1200" height="58" fill="{t['footer_bg']}"/>
-    <line x1="0" y1="292" x2="1200" y2="292" stroke="{t['divider']}" stroke-width="1"/>
-
-    <g transform="translate(40, 321)">
-      <circle cx="0" cy="0" r="4" fill="{t['green']}"/>
-      <circle cx="0" cy="0" r="4" fill="none" stroke="{t['green_ring']}" stroke-width="1.5" opacity="0.7">
-        <animate attributeName="r" values="4;11;4" dur="2.8s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.75;0;0.75" dur="2.8s" repeatCount="indefinite"/>
-      </circle>
-    </g>
-    <text x="56" y="325" font-family="{FONT_MONO}" font-size="11" font-weight="600" fill="{t['ink_mid']}" letter-spacing="1.6">OPEN RESEARCH</text>
-
-    <text x="306" y="325" font-family="{FONT_MONO}" font-size="11" fill="{t['ink_subtle']}" letter-spacing="1.2">
-      <tspan fill="{t['gold']}" font-weight="700">01</tspan><tspan dx="5">PLANNING</tspan>
-      <tspan dx="22" fill="{t['ink_faint']}">·</tspan>
-      <tspan dx="22" fill="{t['gold']}" font-weight="700">02</tspan><tspan dx="5">MANIPULATION</tspan>
-      <tspan dx="22" fill="{t['ink_faint']}">·</tspan>
-      <tspan dx="22" fill="{t['gold']}" font-weight="700">03</tspan><tspan dx="5">LOCOMOTION</tspan>
-      <tspan dx="22" fill="{t['ink_faint']}">·</tspan>
-      <tspan dx="22" fill="{t['gold']}" font-weight="700">04</tspan><tspan dx="5">DEXTERITY</tspan>
-    </text>
-
-    <rect x="1048" y="308" width="118" height="26" rx="13" fill="{t['gold_soft']}" stroke="{t['gold_border']}" stroke-width="1"/>
-    <text x="1107" y="325" text-anchor="middle" font-family="{FONT_MONO}" font-size="11" font-weight="700" fill="{t['gold']}" letter-spacing="1.4">SIM → REAL</text>
   </g>
 
-  <rect x="0.5" y="0.5" width="1199" height="349" rx="16" fill="none" stroke="{t['border']}" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1199" height="267" rx="16" fill="none" stroke="{t['border']}" stroke-width="1"/>
 </svg>
 '''
 
 
 # =============================================================================
-# 2. Unified Humanoid 4-Pillar Architecture Diagram (1200 x 560)
-#    Every single card has its own clean typography (NO bottom pills!) + live animated viewport!
+# 2. Streamlined Humanoid 4-Pillar Architecture Diagram (1200 x 512)
+#    All red-boxed header/eyebrow/viewport-tag/L-R-bar clutter removed;
+#    larger bold titles (28px), larger readable descriptions (15.5px), larger centered animations!
 # =============================================================================
 
 def build_research_humanoid(theme_name: str) -> str:
@@ -624,80 +546,75 @@ def build_research_humanoid(theme_name: str) -> str:
         y: float,
         w: float,
         h: float,
-        idx: str,
-        eyebrow: str,
         title: str,
         lines: list[str],
-        stage_tag: str,
         stage_inner: str,
         clip_id: str,
         anchor_side: str,
         anchor_y: float,
     ) -> str:
         port_x = x + w if anchor_side == "right" else x
-        # Viewport on right side of card: 138 x 162 inset box
-        vx = x + w - 152
-        vy = y + 15
-        vw, vh = 138, h - 30
-        # Map canonical 196 x 154 stage into 138 x 136 (below 20px micro-header)
-        s = 0.68
-        ox = vx + (vw - 196 * s) / 2.0
-        oy = vy + 22 + (vh - 26 - 154 * s) / 2.0
+        # Viewport on right side of card: 146 x 170 inset box (no top label -> huge centered art!)
+        vx = x + w - 160
+        vy = y + 14
+        vw, vh = 146, h - 28
+        # Map canonical 180 x 160 stage cleanly into 146 x 170 with breathing room
+        s = 0.78
+        ox = vx + (vw - 180 * s) / 2.0
+        oy = vy + (vh - 160 * s) / 2.0
 
-        desc_svgs = []
-        for li, line in enumerate(lines):
-            desc_svgs.append(
-                f'<text x="{x + 22:.0f}" y="{y + 114 + li * 20:.0f}" font-family="{FONT_SANS}" font-size="13" fill="{t["ink_muted"]}">{line}</text>'
-            )
+        desc_svgs = [
+            f'<text x="{x + 24:.0f}" y="{y + 106 + li * 24:.0f}" font-family="{FONT_SANS}" font-size="15.2" fill="{t["ink_muted"]}">{line}</text>'
+            for li, line in enumerate(lines)
+        ]
 
         return f'''
     <g>
       <rect x="{x:.0f}" y="{y:.0f}" width="{w:.0f}" height="{h:.0f}" rx="14" fill="url(#rh-card-{theme_name})" stroke="{t['border']}" stroke-width="1"/>
 
-      <!-- Left clean editorial typography (no cluttered pill badges) -->
-      <text x="{x + 22:.0f}" y="{y + 38:.0f}" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="{t['gold']}" letter-spacing="1.4">{idx}<tspan dx="6" fill="{t['ink_faint']}" font-weight="400">//</tspan><tspan dx="6" fill="{t['ink_subtle']}" font-weight="600">{eyebrow}</tspan></text>
-      <text x="{x + 22:.0f}" y="{y + 74:.0f}" font-family="{FONT_SANS}" font-size="23" font-weight="700" fill="{t['ink']}" letter-spacing="-0.2">{title}</text>
-      <line x1="{x + 22:.0f}" y1="{y + 88:.0f}" x2="{x + 52:.0f}" y2="{y + 88:.0f}" stroke="{t['gold']}" stroke-width="2" stroke-linecap="round"/>
+      <!-- Large, airy, ultra-legible typography -->
+      <text x="{x + 24:.0f}" y="{y + 56:.0f}" font-family="{FONT_SANS}" font-size="28" font-weight="700" fill="{t['ink']}" letter-spacing="-0.3">{title}</text>
+      <line x1="{x + 24:.0f}" y1="{y + 73:.0f}" x2="{x + 62:.0f}" y2="{y + 73:.0f}" stroke="{t['gold']}" stroke-width="2.6" stroke-linecap="round"/>
       {"".join(desc_svgs)}
 
-      <!-- Right live animated kinematic viewport -->
+      <!-- Right live animated kinematic viewport (clean, full-height centered!) -->
       <rect x="{vx:.0f}" y="{vy:.0f}" width="{vw:.0f}" height="{vh:.0f}" rx="10" fill="{t['stage_bg']}" stroke="{t['stage_border']}" stroke-width="1"/>
       <g clip-path="url(#{clip_id})">
         <rect x="{vx:.0f}" y="{vy:.0f}" width="{vw:.0f}" height="{vh:.0f}" fill="url(#rh-sgrid-{theme_name})" opacity="0.9"/>
-        <text x="{vx + 10:.0f}" y="{vy + 16:.0f}" font-family="{FONT_MONO}" font-size="8.2" font-weight="600" fill="{t['ink_faint']}" letter-spacing="1">{stage_tag}</text>
         <g transform="translate({ox:.2f}, {oy:.2f}) scale({s:.4f})">
           {stage_inner}
         </g>
       </g>
 
       <!-- Leader connector port -->
-      <circle cx="{port_x:.0f}" cy="{anchor_y:.0f}" r="4.2" fill="{t['card_bg']}" stroke="{t['gold']}" stroke-width="1.8"/>
+      <circle cx="{port_x:.0f}" cy="{anchor_y:.0f}" r="4.4" fill="{t['card_bg']}" stroke="{t['gold']}" stroke-width="1.9"/>
     </g>'''
 
-    # 4 Cards: Left x=20..398 (w=378), Right x=802..1180 (w=378), h=192
-    # Center humanoid shifted dx=-8 (centered at x=592) so both sides have generous leader margins!
+    # 4 Cards: Left x=20..404 (w=384), Right x=796..1180 (w=384), h=198
+    # Top row y=26..224, Bottom row y=270..468. Humanoid shifted vertically dy=-34 to fit compact 512px height!
     dx = -8.0
+    dy = -34.0
 
-    # Strictly non-crossing leader paths aligned to exact humanoid anatomical joint centers
-    lead_plan = f"M 398 132 L 470 132 L 500 102 L {572 + dx:.0f} 102"
-    lead_manip = f"M 802 152 L 750 152 L {695 + dx:.0f} 217"
-    lead_loco = f"M 398 392 L {554 + dx:.0f} 392"
-    lead_dex = f"M 802 384 L 772 384 L {748 + dx:.0f} 316"
+    # Strictly non-crossing anatomical leader paths aligned to exact humanoid joints
+    lead_plan = f"M 404 102 L 474 102 L 508 {102 + dy:.0f} L {572 + dx:.0f} {102 + dy:.0f}"
+    lead_manip = f"M 796 122 L 748 122 L {695 + dx:.0f} {217 + dy:.0f}"
+    lead_loco = f"M 404 {392 + dy:.0f} L {554 + dx:.0f} {392 + dy:.0f}"
+    lead_dex = f"M 796 346 L 770 346 L {748 + dx:.0f} {316 + dy:.0f}"
 
     def leader_svg(d: str, dur: float, begin: float) -> str:
         return f'''
-      <path d="{d}" fill="none" stroke="{t['ink_faint']}" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.65"/>
-      <path d="{d}" fill="none" stroke="url(#rh-gold-{theme_name})" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="26 260" stroke-dashoffset="286">
+      <path d="{d}" fill="none" stroke="{t['ink_faint']}" stroke-width="1.25" stroke-dasharray="4 4" opacity="0.65"/>
+      <path d="{d}" fill="none" stroke="url(#rh-gold-{theme_name})" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="26 260" stroke-dashoffset="286">
         <animate attributeName="stroke-dashoffset" from="286" to="0" dur="{dur:.1f}s" begin="{begin:.1f}s" repeatCount="indefinite"/>
       </path>
-      <circle r="3" fill="{t['gold_bright']}" opacity="0">
+      <circle r="3.1" fill="{t['gold_bright']}" opacity="0">
         <set attributeName="opacity" to="1" begin="{begin:.1f}s"/>
         <animateMotion dur="{dur:.1f}s" begin="{begin:.1f}s" repeatCount="indefinite" path="{d}"/>
       </circle>'''
 
     humanoid = f'''
-    <g id="humanoid-robot-{theme_name}" transform="translate({dx:.0f}, 0)">
-      <line x1="600" y1="54" x2="600" y2="510" stroke="{t['grid']}" stroke-width="1" stroke-dasharray="3 5"/>
+    <g id="humanoid-robot-{theme_name}" transform="translate({dx:.0f}, {dy:.0f})">
+      <line x1="600" y1="54" x2="600" y2="508" stroke="{t['grid']}" stroke-width="1" stroke-dasharray="3 5"/>
       <line x1="516" y1="102" x2="684" y2="102" stroke="{t['grid']}" stroke-width="0.8" stroke-dasharray="2 4" opacity="0.6"/>
       <line x1="516" y1="292" x2="684" y2="292" stroke="{t['grid']}" stroke-width="0.8" stroke-dasharray="2 4" opacity="0.6"/>
       <line x1="516" y1="392" x2="684" y2="392" stroke="{t['grid']}" stroke-width="0.8" stroke-dasharray="2 4" opacity="0.6"/>
@@ -778,7 +695,6 @@ def build_research_humanoid(theme_name: str) -> str:
         <rect x="590" y="128" width="20" height="17" rx="4" fill="{t['body_panel']}"/>
         <line x1="592" y1="136" x2="608" y2="136" stroke="{t['gold']}" stroke-width="1.5"/>
 
-        <!-- Head / Optical Visor -->
         <g>
           <path d="M 576 92
                    C 576 77, 586 70, 600 70
@@ -852,50 +768,46 @@ def build_research_humanoid(theme_name: str) -> str:
       </g>
 
       <!-- Anatomical Target Anchor Reticles -->
-      <circle cx="572" cy="102" r="4" fill="{t['gold_bright']}" stroke="{t['stage_bg']}" stroke-width="1.4"/>
-      <circle cx="695" cy="217" r="4" fill="{t['gold_bright']}" stroke="{t['stage_bg']}" stroke-width="1.4"/>
-      <circle cx="554" cy="392" r="4" fill="{t['gold_bright']}" stroke="{t['stage_bg']}" stroke-width="1.4"/>
+      <circle cx="572" cy="102" r="4.2" fill="{t['gold_bright']}" stroke="{t['stage_bg']}" stroke-width="1.4"/>
+      <circle cx="695" cy="217" r="4.2" fill="{t['gold_bright']}" stroke="{t['stage_bg']}" stroke-width="1.4"/>
+      <circle cx="554" cy="392" r="4.2" fill="{t['gold_bright']}" stroke="{t['stage_bg']}" stroke-width="1.4"/>
     </g>
     '''
 
     card_01 = pillar_card(
-        x=20, y=54, w=378, h=192,
-        idx="01", eyebrow="COGNITION", title="Planning",
+        x=20, y=26, w=384, h=198,
+        title="Planning",
         lines=["Task &amp; motion planning,", "embodied reasoning, and", "predictive world models."],
-        stage_tag="PLANNER // RRT*",
-        stage_inner=stage_art_planning(t, f"rh-plan-{theme_name}"),
+        stage_inner=stage_art_planning(t),
         clip_id=f"rh-c1-{theme_name}",
-        anchor_side="right", anchor_y=132,
+        anchor_side="right", anchor_y=102,
     )
     card_02 = pillar_card(
-        x=802, y=54, w=378, h=192,
-        idx="02", eyebrow="GENERALIST", title="Manipulation",
+        x=796, y=26, w=384, h=198,
+        title="Manipulation",
         lines=["Generalist, mobile, and", "bimanual manipulation", "in open-world scenes."],
-        stage_tag="ARM // 3-DOF FK",
-        stage_inner=stage_art_manipulation(t, f"rh-manip-{theme_name}"),
+        stage_inner=stage_art_manipulation(t),
         clip_id=f"rh-c2-{theme_name}",
-        anchor_side="left", anchor_y=152,
+        anchor_side="left", anchor_y=122,
     )
     card_03 = pillar_card(
-        x=20, y=308, w=378, h=192,
-        idx="03", eyebrow="WHOLE-BODY", title="Locomotion",
+        x=20, y=270, w=384, h=198,
+        title="Locomotion",
         lines=["Whole-body control,", "agile bipedal gait, and", "sim-to-real transfer."],
-        stage_tag="GAIT // Φ(t)",
         stage_inner=stage_art_locomotion(t, f"rh-loco-{theme_name}"),
         clip_id=f"rh-c3-{theme_name}",
-        anchor_side="right", anchor_y=392,
+        anchor_side="right", anchor_y=358,
     )
     card_04 = pillar_card(
-        x=802, y=308, w=378, h=192,
-        idx="04", eyebrow="DEXTEROUS HANDS", title="Dexterity",
+        x=796, y=270, w=384, h=198,
+        title="Dexterity",
         lines=["Multi-finger grasping,", "in-hand manipulation,", "and tactile force control."],
-        stage_tag="HAND // 5-FINGER",
-        stage_inner=stage_art_dexterous(t, f"rh-dex-{theme_name}"),
+        stage_inner=stage_art_dexterous(t),
         clip_id=f"rh-c4-{theme_name}",
-        anchor_side="left", anchor_y=384,
+        anchor_side="left", anchor_y=346,
     )
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 556" width="1200" height="556" role="img" aria-label="CAPTAIN Robotics Four Research Pillars mapped onto a Humanoid Robot: Planning, Manipulation, Locomotion, and Dexterity">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 512" width="1200" height="512" role="img" aria-label="CAPTAIN Robotics Four Research Pillars: Planning, Manipulation, Locomotion, and Dexterity">
   <defs>
     <linearGradient id="rh-bg-{theme_name}" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="{t['bg_top']}"/>
@@ -916,27 +828,24 @@ def build_research_humanoid(theme_name: str) -> str:
     <pattern id="rh-sgrid-{theme_name}" width="14" height="14" patternUnits="userSpaceOnUse">
       <path d="M 14 0 L 0 0 0 14" fill="none" stroke="{t['grid']}" stroke-width="0.6"/>
     </pattern>
-    <radialGradient id="rh-mask-g-{theme_name}" cx="50%" cy="52%" r="46%">
+    <radialGradient id="rh-mask-g-{theme_name}" cx="50%" cy="50%" r="46%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
       <stop offset="66%" stop-color="#ffffff" stop-opacity="0.35"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05"/>
     </radialGradient>
     <mask id="rh-grid-mask-{theme_name}">
-      <rect x="0" y="0" width="1200" height="556" fill="url(#rh-mask-g-{theme_name})"/>
+      <rect x="0" y="0" width="1200" height="512" fill="url(#rh-mask-g-{theme_name})"/>
     </mask>
-    <clipPath id="rh-clip-{theme_name}"><rect x="0.5" y="0.5" width="1199" height="555" rx="16"/></clipPath>
-    <clipPath id="rh-c1-{theme_name}"><rect x="246" y="69" width="138" height="162" rx="10"/></clipPath>
-    <clipPath id="rh-c2-{theme_name}"><rect x="1028" y="69" width="138" height="162" rx="10"/></clipPath>
-    <clipPath id="rh-c3-{theme_name}"><rect x="246" y="323" width="138" height="162" rx="10"/></clipPath>
-    <clipPath id="rh-c4-{theme_name}"><rect x="1028" y="323" width="138" height="162" rx="10"/></clipPath>
+    <clipPath id="rh-clip-{theme_name}"><rect x="0.5" y="0.5" width="1199" height="511" rx="16"/></clipPath>
+    <clipPath id="rh-c1-{theme_name}"><rect x="244" y="40" width="146" height="170" rx="10"/></clipPath>
+    <clipPath id="rh-c2-{theme_name}"><rect x="1020" y="40" width="146" height="170" rx="10"/></clipPath>
+    <clipPath id="rh-c3-{theme_name}"><rect x="244" y="284" width="146" height="170" rx="10"/></clipPath>
+    <clipPath id="rh-c4-{theme_name}"><rect x="1020" y="284" width="146" height="170" rx="10"/></clipPath>
   </defs>
 
   <g clip-path="url(#rh-clip-{theme_name})">
-    <rect x="0" y="0" width="1200" height="556" fill="url(#rh-bg-{theme_name})"/>
-    <rect x="0" y="0" width="1200" height="556" fill="url(#rh-grid-{theme_name})" mask="url(#rh-grid-mask-{theme_name})"/>
-
-    <text x="24" y="33" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" fill="{t['ink_subtle']}" letter-spacing="2">SYSTEM ARCHITECTURE<tspan dx="10" fill="{t['ink_faint']}">//</tspan><tspan dx="10" fill="{t['gold']}">EMBODIED INTELLIGENCE STACK</tspan></text>
-    <text x="1176" y="33" text-anchor="end" font-family="{FONT_MONO}" font-size="10" fill="{t['ink_faint']}" letter-spacing="1.4">HEAD · ARMS · LEGS · 5-FINGER HANDS</text>
+    <rect x="0" y="0" width="1200" height="512" fill="url(#rh-bg-{theme_name})"/>
+    <rect x="0" y="0" width="1200" height="512" fill="url(#rh-grid-{theme_name})" mask="url(#rh-grid-mask-{theme_name})"/>
 
     <g>
       {leader_svg(lead_plan, 3.8, 0.0)}
@@ -952,167 +861,10 @@ def build_research_humanoid(theme_name: str) -> str:
     {card_03}
     {card_04}
 
-    <text x="600" y="538" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" fill="{t['ink_faint']}" letter-spacing="1.6">HUMANOID EMBODIMENT<tspan dx="10">·</tspan><tspan dx="10">FROM HIGH-LEVEL REASONING TO TACTILE DEXTERITY</tspan></text>
+    <text x="600" y="494" text-anchor="middle" font-family="{FONT_MONO}" font-size="11" fill="{t['ink_subtle']}" letter-spacing="1.6">HUMANOID EMBODIMENT<tspan dx="12">·</tspan><tspan dx="12">FROM HIGH-LEVEL REASONING TO TACTILE DEXTERITY</tspan></text>
   </g>
 
-  <rect x="0.5" y="0.5" width="1199" height="555" rx="16" fill="none" stroke="{t['border']}" stroke-width="1"/>
-</svg>
-'''
-
-
-# =============================================================================
-# 3. Standalone Clean Cards (588 x 216, NO bottom pill badges!)
-# =============================================================================
-
-def card_shell(
-    theme_name: str,
-    card_id: str,
-    index: str,
-    eyebrow: str,
-    title: str,
-    desc1: str,
-    desc2: str,
-    stage_tag: str,
-    stage_inner: str,
-) -> str:
-    t = THEMES[theme_name]
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 216" width="588" height="216" role="img" aria-label="{title}">
-  <defs>
-    <linearGradient id="cbg-{card_id}-{theme_name}" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="{t['card_bg']}"/>
-      <stop offset="100%" stop-color="{t['card_bg_bot']}"/>
-    </linearGradient>
-    <pattern id="sgrid-{card_id}-{theme_name}" width="16" height="16" patternUnits="userSpaceOnUse">
-      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="{t['grid']}" stroke-width="0.65"/>
-    </pattern>
-    <clipPath id="stage-clip-{card_id}-{theme_name}">
-      <rect x="372" y="20" width="196" height="176" rx="10"/>
-    </clipPath>
-  </defs>
-
-  <rect x="0.5" y="0.5" width="587" height="215" rx="14" fill="url(#cbg-{card_id}-{theme_name})" stroke="{t['border']}" stroke-width="1"/>
-
-  <g>
-    <text x="32" y="56" font-family="{FONT_MONO}" font-size="11" font-weight="700" fill="{t['gold']}" letter-spacing="1.6">{index}<tspan dx="8" fill="{t['ink_faint']}" font-weight="400">//</tspan><tspan dx="8" fill="{t['ink_subtle']}" font-weight="600">{eyebrow}</tspan></text>
-    <text x="32" y="96" font-family="{FONT_SANS}" font-size="25" font-weight="700" fill="{t['ink']}" letter-spacing="-0.2">{title}</text>
-    <line x1="32" y1="112" x2="64" y2="112" stroke="{t['gold']}" stroke-width="2.2" stroke-linecap="round"/>
-    <text x="32" y="141" font-family="{FONT_SANS}" font-size="14" fill="{t['ink_muted']}">{desc1}</text>
-    <text x="32" y="163" font-family="{FONT_SANS}" font-size="14" fill="{t['ink_muted']}">{desc2}</text>
-  </g>
-
-  <rect x="372" y="20" width="196" height="176" rx="10" fill="{t['stage_bg']}" stroke="{t['stage_border']}" stroke-width="1"/>
-  <g clip-path="url(#stage-clip-{card_id}-{theme_name})">
-    <rect x="372" y="20" width="196" height="176" fill="url(#sgrid-{card_id}-{theme_name})" opacity="0.9"/>
-    <text x="384" y="36" font-family="{FONT_MONO}" font-size="9" fill="{t['ink_faint']}" letter-spacing="1">{stage_tag}</text>
-    <g transform="translate(372, 38)">
-      {stage_inner}
-    </g>
-  </g>
-</svg>
-'''
-
-
-def build_card_planning(theme_name: str) -> str:
-    t = THEMES[theme_name]
-    return card_shell(
-        theme_name, "planning", "01", "EMBODIED COGNITION", "Planning",
-        "Embodied task and motion planning,",
-        "reasoning, and predictive world models.",
-        "PLANNER // RRT*", stage_art_planning(t, f"card-plan-{theme_name}"),
-    )
-
-
-def build_card_manipulation(theme_name: str) -> str:
-    t = THEMES[theme_name]
-    return card_shell(
-        theme_name, "manipulation", "02", "GENERALIST SKILLS", "Manipulation",
-        "Generalist, mobile, and bimanual",
-        "robotic manipulation in open worlds.",
-        "ARM // 3-DOF FK", stage_art_manipulation(t, f"card-manip-{theme_name}"),
-    )
-
-
-def build_card_locomotion(theme_name: str) -> str:
-    t = THEMES[theme_name]
-    return card_shell(
-        theme_name, "locomotion", "03", "WHOLE-BODY DYNAMICS", "Locomotion",
-        "Whole-body control, agile locomotion,",
-        "and robust sim-to-real transfer.",
-        "GAIT PHASE // Φ(t)", stage_art_locomotion(t, f"card-loco-{theme_name}"),
-    )
-
-
-def build_card_dexterous(theme_name: str) -> str:
-    t = THEMES[theme_name]
-    return card_shell(
-        theme_name, "dexterous", "04", "DEXTEROUS HANDS", "Dexterity",
-        "Multi-finger grasping, in-hand",
-        "manipulation, and tactile force control.",
-        "HAND // 5-FINGER", stage_art_dexterous(t, f"card-dex-{theme_name}"),
-    )
-
-
-# =============================================================================
-# 4. Telemetry Strip (1200 x 84)
-# =============================================================================
-
-def build_telemetry(
-    theme_name: str,
-    repos_label: str = "03",
-    stars_label: str = "LIVE",
-    synced_label: str = "AUTO-SYNCED",
-    launch_mode: bool = False,
-) -> str:
-    t = THEMES[theme_name]
-    if launch_mode:
-        cells = [
-            ("AFFILIATION", "WHU · SAI", "Wuhan University"),
-            ("RESEARCH GROUP", "CAPTAIN", "Embodied AI &amp; Robotics"),
-            ("RESEARCH PILLARS", "04", "Plan · Manip · Loco · Dex"),
-            ("OPEN RESEARCH", "ACTIVE", synced_label),
-        ]
-    else:
-        cells = [
-            ("PUBLIC REPOS", repos_label, "Open-Source Code &amp; Stacks"),
-            ("COMMUNITY STARS", stars_label, "Across Organization"),
-            ("RESEARCH PILLARS", "04", "Plan · Manip · Loco · Dex"),
-            ("LAB ECOSYSTEM", "WHU · SAI", synced_label),
-        ]
-    cell_w = 1200 / len(cells)
-    parts = []
-    for i, (label, val, sub) in enumerate(cells):
-        x0 = i * cell_w
-        if i > 0:
-            parts.append(
-                f'<line x1="{x0:.0f}" y1="16" x2="{x0:.0f}" y2="68" stroke="{t["divider"]}" stroke-width="1"/>'
-            )
-        cx = x0 + 28
-        parts.append(
-            f'<text x="{cx:.0f}" y="29" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{t["ink_subtle"]}" letter-spacing="1.6">{label}</text>'
-        )
-        val_color = t["gold"] if i == 2 else t["ink"]
-        parts.append(
-            f'<text x="{cx:.0f}" y="58" font-family="{FONT_SANS}" font-size="22" font-weight="700" fill="{val_color}">{val}</text>'
-        )
-        parts.append(
-            f'<text x="{x0 + cell_w - 24:.0f}" y="56" text-anchor="end" font-family="{FONT_MONO}" font-size="10" fill="{t["ink_faint"]}">{sub}</text>'
-        )
-
-    live_dot = f'''
-    <circle cx="1044" cy="25.5" r="3.2" fill="{t['green']}">
-      <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/>
-    </circle>'''
-
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="CAPTAIN Robotics Organization Telemetry">
-  <defs>
-    <linearGradient id="tbg-{theme_name}" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="{t['card_bg']}"/>
-      <stop offset="100%" stop-color="{t['card_bg_bot']}"/>
-    </linearGradient>
-  </defs>
-  <rect x="0.5" y="0.5" width="1199" height="83" rx="12" fill="url(#tbg-{theme_name})" stroke="{t['border']}" stroke-width="1"/>
-  {''.join(parts)}
-  {live_dot}
+  <rect x="0.5" y="0.5" width="1199" height="511" rx="16" fill="none" stroke="{t['border']}" stroke-width="1"/>
 </svg>
 '''
 
@@ -1120,19 +872,14 @@ def build_telemetry(
 def main() -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     cr_data = json.loads(CR_DATA_PATH.read_text(encoding="utf-8"))
-    now_str = datetime.now(timezone.utc).strftime("SYNC %Y-%m-%d")
 
     for theme in ("light", "dark"):
         (ASSETS_DIR / f"hero-{theme}.svg").write_text(build_hero(theme, cr_data), encoding="utf-8")
         (ASSETS_DIR / f"research-humanoid-{theme}.svg").write_text(build_research_humanoid(theme), encoding="utf-8")
-        (ASSETS_DIR / f"telemetry-{theme}.svg").write_text(
-            build_telemetry(theme, synced_label=now_str, launch_mode=True),
-            encoding="utf-8",
-        )
 
     for svg_file in sorted(ASSETS_DIR.glob("*.svg")):
         ET.fromstring(svg_file.read_text(encoding="utf-8"))
-    print(f"Generated & XML-verified {len(list(ASSETS_DIR.glob('*.svg')))} SVGs in {ASSETS_DIR}")
+    print(f"Generated & XML-verified streamlined SVGs in {ASSETS_DIR}")
 
 
 if __name__ == "__main__":
