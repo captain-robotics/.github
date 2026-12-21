@@ -1,9 +1,10 @@
 <p align="center">
   <a href="http://www.captain-whu.com/en/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/hero-dark.svg?v=4" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/hero-light.svg?v=4" />
-      <img alt="CAPTAIN Robotics — Towards General Embodied Intelligence" src="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/hero-light.svg?v=4" width="100%" />
+      <source media="(max-width: 720px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/captain-team-mobile-dark.svg" />
+      <source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/captain-team-mobile.svg" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/captain-team-dark.svg" />
+      <img alt="CAPTAIN Robotics at Wuhan University — Towards General Embodied Intelligence. Illustrated group portrait." src="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/captain-team.svg" width="100%" />
     </picture>
   </a>
 </p>
@@ -16,9 +17,10 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/research-humanoid-dark.svg?v=3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/research-humanoid-light.svg?v=3" />
-    <img alt="CAPTAIN Robotics — Four Research Pillars mapped onto a Humanoid Robot: Planning, Manipulation, Locomotion, and Dexterity" src="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/research-humanoid-light.svg?v=3" width="100%" />
+    <source media="(max-width: 720px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/research-mobile-dark.svg" />
+    <source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/research-mobile-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/research-dark.svg" />
+    <img alt="Planning — Task &amp; motion planning, embodied reasoning, and predictive world models. Manipulation — Generalist, mobile, and bimanual manipulation in open-world scenes. Locomotion — Whole-body control, agile bipedal gait, and sim-to-real transfer. Dexterity — Multi-finger grasping, in-hand manipulation, and tactile force control." src="https://raw.githubusercontent.com/captain-robotics/.github/main/profile/assets/research-light.svg" width="100%" />
   </picture>
 </p>
 
